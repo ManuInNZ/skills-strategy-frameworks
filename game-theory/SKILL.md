@@ -6,35 +6,35 @@ user-invocable: false
 tools: ["Read", "Write", "Edit", "Agent"]
 ---
 
-# 🎯 Game Theory for Business Strategy (게임이론 전략 분석)
+# 🎯 Game Theory for Business Strategy
 
 Analyze competitive interactions, predict rival behavior, and design winning strategies using game theory frameworks.
 
 ---
 
-## 1. Core Concepts (핵심 개념)
+## 1. Core Concepts
 
 Every strategic interaction can be decomposed into five elements:
 
 | Element | Description | Example |
 |---------|-------------|---------|
-| **Players (플레이어)** | Decision-makers in the game | Firms, regulators, customers |
-| **Strategies (전략)** | Available actions for each player | Price high/low, enter/stay out |
-| **Payoffs (보수)** | Outcomes for each strategy combination | Profit, market share, reputation |
-| **Information (정보)** | What each player knows when deciding | Costs, demand, rival's move |
-| **Equilibrium (균형)** | Stable outcome where no one wants to deviate | Nash Equilibrium |
+| **Players** | Decision-makers in the game | Firms, regulators, customers |
+| **Strategies** | Available actions for each player | Price high/low, enter/stay out |
+| **Payoffs** | Outcomes for each strategy combination | Profit, market share, reputation |
+| **Information** | What each player knows when deciding | Costs, demand, rival's move |
+| **Equilibrium** | Stable outcome where no one wants to deviate | Nash Equilibrium |
 
 ### Information Types
-- **Perfect information (완전정보)**: All previous moves are observable (chess)
-- **Imperfect information (불완전정보)**: Some moves are hidden (poker)
-- **Complete information (완비정보)**: All payoffs are common knowledge
-- **Incomplete information (불완비정보)**: Some payoffs are private (costs, willingness to pay)
+- **Perfect information**: All previous moves are observable (chess)
+- **Imperfect information**: Some moves are hidden (poker)
+- **Complete information**: All payoffs are common knowledge
+- **Incomplete information**: Some payoffs are private (costs, willingness to pay)
 
 ---
 
-## 2. Classic Games (고전 게임)
+## 2. Classic Games
 
-### 2.1 🔒 Prisoner's Dilemma (죄수의 딜레마)
+### 2.1 🔒 Prisoner's Dilemma
 
 The most famous game in theory. Individual rationality leads to collective irrationality.
 
@@ -52,8 +52,8 @@ Player A      ├───────────┼─────────
 **Dominant strategy**: Both defect, even though mutual cooperation yields higher payoffs.
 
 **Business applications**:
-- **Price wars (가격전쟁)**: Two firms cutting prices until margins collapse
-- **Advertising arms races (광고 경쟁)**: Both spend heavily, neither gains share
+- **Price wars**: Two firms cutting prices until margins collapse
+- **Advertising arms races**: Both spend heavily, neither gains share
 - **R&D investment**: Overinvest to avoid falling behind
 - **Environmental compliance**: Pollute if rival pollutes (race to the bottom)
 
@@ -61,7 +61,7 @@ Player A      ├───────────┼─────────
 
 ---
 
-### 2.2 🐔 Chicken Game (치킨 게임)
+### 2.2 🐔 Chicken Game
 
 Two players drive toward each other. Swerving is safe but humiliating; going straight wins — unless both go straight.
 
@@ -79,8 +79,8 @@ Player A      ├───────────┼─────────
 **Key insight**: Two Nash Equilibria exist. The player who credibly commits first wins.
 
 **Business applications**:
-- **Market entry (시장 진입)**: Two firms eyeing the same niche — room for one
-- **Standards wars (표준 전쟁)**: VHS vs Betamax, Blu-ray vs HD DVD
+- **Market entry**: Two firms eyeing the same niche — room for one
+- **Standards wars**: VHS vs Betamax, Blu-ray vs HD DVD
 - **Capacity expansion**: Building a plant signals commitment
 - **Hostile takeovers**: Bidding wars where walking away is costly
 
@@ -88,7 +88,7 @@ Player A      ├───────────┼─────────
 
 ---
 
-### 2.3 🦌 Stag Hunt (사슴 사냥)
+### 2.3 🦌 Stag Hunt
 
 Cooperation yields the best outcome, but requires trust. Defection is safe.
 
@@ -106,7 +106,7 @@ Player A      ├───────────┼─────────
 **Key insight**: Two equilibria — one payoff-dominant (Stag, Stag), one risk-dominant (Hare, Hare). Trust determines which prevails.
 
 **Business applications**:
-- **Industry standards (산업 표준)**: Adopting a common platform benefits all, but only if everyone commits
+- **Industry standards**: Adopting a common platform benefits all, but only if everyone commits
 - **Joint ventures**: Both must invest fully for the venture to succeed
 - **Supply chain coordination**: Lean inventory works only if all partners are reliable
 - **Technology adoption**: Network effects require critical mass
@@ -115,7 +115,7 @@ Player A      ├───────────┼─────────
 
 ---
 
-### 2.4 💑 Battle of the Sexes (성별 전쟁)
+### 2.4 💑 Battle of the Sexes
 
 Both players prefer coordination, but disagree on which outcome to coordinate on.
 
@@ -133,7 +133,7 @@ Player A      ├───────────┼─────────
 **Key insight**: Coordination is better than miscoordination, but who gets their preferred outcome?
 
 **Business applications**:
-- **Technology standards (기술 표준)**: Apple vs Google ecosystem — both want a standard, each prefers their own
+- **Technology standards**: Apple vs Google ecosystem — both want a standard, each prefers their own
 - **Industry consortia**: Joint R&D where partners have different preferred approaches
 - **Merger negotiations**: Both benefit from merging but disagree on terms
 - **Platform competition**: Developers and users coordinating on which platform to adopt
@@ -142,7 +142,7 @@ Player A      ├───────────┼─────────
 
 ---
 
-## 3. 📐 Nash Equilibrium (내쉬 균형)
+## 3. 📐 Nash Equilibrium
 
 ### What It Is
 A strategy profile where **no player can improve their payoff by unilaterally changing their strategy**, given what others are doing.
@@ -177,14 +177,14 @@ Cells where BOTH payoffs are underlined = Nash Equilibria
 - **Limitation**: Does not mean the outcome is optimal (Prisoner's Dilemma)
 - **Multiple NE**: When multiple exist, focal points or dynamics determine which emerges
 
-### Mixed Strategy Nash Equilibrium (혼합 전략 균형)
+### Mixed Strategy Nash Equilibrium
 When no pure-strategy NE exists (or in addition to pure NE), players randomize. Each player chooses a probability distribution over strategies that makes the other player indifferent.
 
 ---
 
-## 4. 🌳 Sequential Games (순차 게임)
+## 4. 🌳 Sequential Games
 
-### Game Trees and Backward Induction (역진 귀납법)
+### Game Trees and Backward Induction
 
 When players move in sequence, represent the game as a tree and solve backwards.
 
@@ -205,13 +205,13 @@ Fight    Accommodate
 2. At Player A's node: Enter (2 > 0) → A enters knowing B accommodates
 3. **Subgame Perfect Equilibrium**: (Enter, Accommodate)
 
-### First-Mover Advantage (선발자 이점)
+### First-Mover Advantage
 - Setting industry standards (QWERTY keyboard)
 - Capturing scarce resources (spectrum licenses)
 - Building brand recognition and switching costs
 - Preemptive capacity investment
 
-### Second-Mover Advantage (후발자 이점)
+### Second-Mover Advantage
 - Learning from pioneer's mistakes
 - Free-riding on market education costs
 - Technology leapfrogging
@@ -220,7 +220,7 @@ Fight    Accommodate
 
 ---
 
-## 5. 🔄 Repeated Games (반복 게임)
+## 5. 🔄 Repeated Games
 
 ### The Shadow of the Future
 
@@ -232,19 +232,19 @@ When players interact repeatedly, cooperation can emerge even without binding co
 
 | Strategy | Rule | Pros | Cons |
 |----------|------|------|------|
-| **Tit-for-Tat (팃포탯)** | Cooperate first, then copy opponent's last move | Simple, forgiving, retaliatory | Gets locked in mutual defection |
+| **Tit-for-Tat** | Cooperate first, then copy opponent's last move | Simple, forgiving, retaliatory | Gets locked in mutual defection |
 | **Grim Trigger** | Cooperate until defection, then always defect | Maximum deterrence | No forgiveness, one mistake is fatal |
 | **Win-Stay, Lose-Shift** | Repeat action if payoff was good, switch if bad | Self-correcting | Exploitable in some settings |
 | **Generous Tit-for-Tat** | TFT but occasionally forgive defection | Breaks defection cycles | Slightly exploitable |
 
-### Reputation (평판)
+### Reputation
 
 In repeated games, reputation is a strategic asset:
 - **Building reputation**: Consistently follow through on threats/promises
 - **Reputation for toughness**: Deters entry (e.g., predatory pricing in early periods)
 - **Reputation for fairness**: Enables cooperation (e.g., fair supplier relationships)
 
-### Credible Threats (신뢰할 수 있는 위협)
+### Credible Threats
 
 A threat is credible only if carrying it out is in the threatener's interest when the time comes.
 
@@ -253,7 +253,7 @@ A threat is credible only if carrying it out is in the threatener's interest whe
 
 ---
 
-## 6. 🤝 Co-opetition (코피티션)
+## 6. 🤝 Co-opetition
 
 ### Brandenburger & Nalebuff Value Net
 
@@ -262,18 +262,18 @@ Not all interactions are zero-sum. **Co-opetition** = simultaneous cooperation a
 ```
                   ┌──────────────┐
                   │  Customers   │
-                  │   (고객)      │
+                  │   CUSTOMERS  │
                   └──────┬───────┘
                          │
   ┌──────────────┐ ┌─────┴─────┐ ┌──────────────┐
   │ Complementors├─┤   YOUR    ├─┤  Competitors  │
-  │   (보완자)    │ │  COMPANY  │ │   (경쟁자)    │
-  └──────────────┘ │  (자사)   │ └──────────────┘
+  │ COMPLEMENTORS │ │ COMPANY  │ │  COMPETITORS  │
+  └──────────────┘ │          │ └──────────────┘
                    └─────┬─────┘
                          │
                   ┌──────┴───────┐
                   │  Suppliers   │
-                  │   (공급자)    │
+                  │   SUPPLIERS  │
                   └──────────────┘
 ```
 
@@ -289,16 +289,16 @@ Not all interactions are zero-sum. **Co-opetition** = simultaneous cooperation a
 
 ### Complementor vs Competitor
 
-- **Complementor (보완자)**: A player whose product/service makes yours MORE valuable
+- **Complementor**: A player whose product/service makes yours MORE valuable
   - Example: App developers are complementors to smartphone makers
-- **Competitor (경쟁자)**: A player whose product/service makes yours LESS valuable
+- **Competitor**: A player whose product/service makes yours LESS valuable
   - Example: Android vs iOS
 
 **The same player can be BOTH**: Samsung supplies Apple with screens (complementor) while competing in smartphones (competitor).
 
 ---
 
-## 7. 🔥 Commitment Devices and Strategic Moves (전략적 행동)
+## 7. 🔥 Commitment Devices and Strategic Moves
 
 ### Types of Strategic Moves
 
@@ -308,7 +308,7 @@ Not all interactions are zero-sum. **Co-opetition** = simultaneous cooperation a
 | **Threat** | "If you do X, I'll do Y (bad for both)" | Predatory pricing threat |
 | **Promise** | "If you do X, I'll do Y (good for both)" | Most-favored-customer clause |
 
-### Burning Bridges (다리 태우기)
+### Burning Bridges
 
 Making retreat impossible so the opponent knows you'll fight:
 - **Hernán Cortés**: Burned his ships so soldiers had to conquer or die
@@ -327,9 +327,9 @@ Making retreat impossible so the opponent knows you'll fight:
 
 ---
 
-## 8. 💼 Business Applications (비즈니스 적용)
+## 8. 💼 Business Applications
 
-### 8.1 Pricing Strategy (가격 전략)
+### 8.1 Pricing Strategy
 
 | Situation | Game | Recommended Strategy |
 |-----------|------|---------------------|
@@ -338,7 +338,7 @@ Making retreat impossible so the opponent knows you'll fight:
 | Commodity market | Bertrand competition | Differentiate to escape price competition |
 | New entrant pricing | Sequential game | Limit pricing or accommodation |
 
-### 8.2 Market Entry (시장 진입)
+### 8.2 Market Entry
 
 **Entrant's Decision Tree**:
 1. Is the incumbent's threat of retaliation credible?
@@ -346,17 +346,17 @@ Making retreat impossible so the opponent knows you'll fight:
 3. Is there room for both players (or is it a Chicken Game)?
 4. Can I enter a niche to avoid direct confrontation?
 
-### 8.3 Negotiation (협상)
+### 8.3 Negotiation
 
 | Tactic | Game Theory Basis |
 |--------|-------------------|
-| BATNA (최선의 대안) | Outside option determines reservation price |
+| BATNA | Outside option determines reservation price |
 | Anchoring | Focal point in multiple equilibria |
 | Deadlines | Changing the game from infinite to finite |
 | Package deals | Expanding the scope to create value |
 | Walk-away credibility | Commitment device |
 
-### 8.4 Auctions (경매)
+### 8.4 Auctions
 
 | Type | Strategy | Winner's Curse Risk |
 |------|----------|---------------------|
@@ -365,7 +365,7 @@ Making retreat impossible so the opponent knows you'll fight:
 | **Sealed first-price** | Shade bid below valuation | High |
 | **Sealed second-price (Vickrey)** | Bid true valuation | None (dominant strategy) |
 
-### 8.5 Platform Competition (플랫폼 경쟁)
+### 8.5 Platform Competition
 
 Key game-theoretic dynamics:
 - **Network effects**: More users attract more complementors (positive feedback)

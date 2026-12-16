@@ -6,7 +6,7 @@ user-invocable: false
 tools: ["Read", "Write", "Edit", "Agent"]
 ---
 
-# Disruptive Innovation Framework (파괴적 혁신)
+# Disruptive Innovation Framework
 
 > "The reason why it is so difficult for existing firms to capitalize on disruptive innovations is that their processes and their business model that make them good at the existing business actually make them bad at competing for the disruption." — Clayton Christensen
 
@@ -20,16 +20,16 @@ tools: ["Read", "Write", "Edit", "Agent"]
 
 ---
 
-## 1. 🧠 Core Theory: The Innovator's Dilemma (혁신기업의 딜레마)
+## 1. 🧠 Core Theory: The Innovator's Dilemma
 
 ### Why Good Management Leads to Failure
 
 The central paradox: **companies fail not because they are poorly managed, but because they are well managed.** Good managers do exactly what they are trained to do:
 
-1. **Listen to their best customers** (최우수 고객 경청) — but best customers demand sustaining improvements, not disruptive ones
-2. **Invest in highest-margin opportunities** (고수익 투자) — but disruptive products start in low-margin, small markets
-3. **Target large, growing markets** (대규모 시장 추구) — but disruptive markets start small and uncertain
-4. **Analyze data rigorously** (데이터 기반 분석) — but disruptive markets have no data yet
+1. **Listen to their best customers** — but best customers demand sustaining improvements, not disruptive ones
+2. **Invest in highest-margin opportunities** — but disruptive products start in low-margin, small markets
+3. **Target large, growing markets** — but disruptive markets start small and uncertain
+4. **Analyse data rigorously** — but disruptive markets have no data yet
 
 ### The Mechanism of Failure
 
@@ -59,15 +59,15 @@ The central paradox: **companies fail not because they are poorly managed, but b
 
 ---
 
-## 2. 📊 Two Types of Disruption (파괴적 혁신의 두 유형)
+## 2. 📊 Two Types of Disruption
 
-### Type A: Low-End Disruption (저가 시장 파괴)
+### Type A: Low-End Disruption
 
-**Target**: Overserved customers (과잉 서비스 고객) — customers who are paying for more performance than they need.
+**Target**: Overserved customers — those paying for more performance than they need.
 
 ```
   Performance
-  (성능)
+  Performance
        │
    High│          ╱ Incumbent's trajectory
        │        ╱   (sustaining innovation)
@@ -82,7 +82,7 @@ The central paradox: **companies fail not because they are poorly managed, but b
        │     ╱    (simpler, cheaper, "worse")
        │   ╱
        │ ╱
-       └──────────────────────────────── Time (시간)
+       └──────────────────────────────── Time
 ```
 
 **Mechanism**:
@@ -99,31 +99,31 @@ The central paradox: **companies fail not because they are poorly managed, but b
 | Discount retailers | Department stores | Price-sensitive shoppers |
 | Android phones | Premium smartphones | Price-sensitive phone buyers |
 
-### Type B: New-Market Disruption (신시장 파괴)
+### Type B: New-Market Disruption
 
-**Target**: Non-consumers (비소비자) — people who couldn't use existing solutions due to cost, skill, or access barriers.
+**Target**: Non-consumers — people who couldn't use existing solutions due to cost, skill, or access barriers.
 
 ```
   Performance
-  (성능)
+  Performance
        │
        │           Incumbent's market
        │          ┌─────────────┐
        │          │  Existing   │
        │          │  customers  │
-       │          │  (기존 고객) │
+       │          │  Existing customers │
        │          └─────────────┘
        │
        │                        New-market disruptor
        │                       ┌─────────────────────┐
        │                       │   Non-consumers      │
-       │                       │   (비소비자)          │
+       │                       │   Non-consumers        │
        │                       │   "I couldn't use    │
        │                       │    the old solution" │
        │                       └─────────────────────┘
        │
        └──────────────────────────────── Accessibility / Simplicity
-                                        (접근성 / 단순성)
+                                        Accessibility / Simplicity
 ```
 
 **Mechanism**:
@@ -142,36 +142,36 @@ The central paradox: **companies fail not because they are poorly managed, but b
 
 ---
 
-## 3. 📈 Performance Trajectory Diagram (성능 궤적 다이어그램)
+## 3. 📈 Performance Trajectory Diagram
 
 This is the **single most important diagram** in disruption theory:
 
 ```
   Performance
-  (성능)
+  Performance
        │
        │                                    ╱ Sustaining trajectory
-       │                                  ╱   (기존 기업의 지속적 혁신)
+       │                                  ╱   Incumbent's sustaining innovation
        │                                ╱
        │                              ╱
        │                            ╱
        │  ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄╱┄┄┄┄┄  Demand ceiling
-       │                        ╱         (고객이 필요로 하는 최대 성능)
+       │                        ╱         Maximum performance customers need
        │                      ╱
        │                    ╱
        │                  ╱               THE GAP
-       │                ╱          ← (과잉 성능 영역) →
+       │                ╱          ← Overserved performance →
        │              ╱
        │            ╱
        │          ╱       ┄┄┄┄┄┄┄┄┄┄┄┄┄  Demand floor
-       │        ╱         ↗               ("충분한" 성능 수준)
+       │        ╱         ↗               "Good enough" performance level
        │      ╱        ╱
        │    ╱       ╱  Disruptive trajectory
-       │  ╱      ╱     (파괴적 혁신 궤적)
+       │  ╱      ╱     Disruptive trajectory
        │╱     ╱
        │   ╱          ← DISRUPTION ZONE →
-       │╱               (여기서 파괴가 일어남)
-       └──────────────────────────────────────── Time (시간)
+       │╱               Disruption occurs here
+       └──────────────────────────────────────── Time
             T1        T2        T3        T4
 
   T1: Disruptor enters (low performance, low price)
@@ -184,11 +184,11 @@ This is the **single most important diagram** in disruption theory:
 
 ---
 
-## 4. ✅ Disruption Litmus Test (파괴적 혁신 판별 검증)
+## 4. ✅ Disruption Litmus Test
 
 **All three conditions must be TRUE** for a genuine disruption threat:
 
-### Condition 1: Does the entrant target overserved customers or non-consumers? (과잉서비스 고객 또는 비소비자를 대상으로 하는가?)
+### Condition 1: Does the entrant target overserved customers or non-consumers?
 
 ```
   ┌────────────────────────────────────────────────┐
@@ -206,7 +206,7 @@ This is the **single most important diagram** in disruption theory:
   └────────────────────────────────────────────────┘
 ```
 
-### Condition 2: Does the innovation have a trajectory that will eventually meet mainstream needs? (궤적이 결국 주류 시장의 요구를 충족시킬 수 있는가?)
+### Condition 2: Does the innovation have a trajectory that will eventually meet mainstream needs?
 
 ```
   ┌────────────────────────────────────────────────┐
@@ -222,7 +222,7 @@ This is the **single most important diagram** in disruption theory:
   └────────────────────────────────────────────────┘
 ```
 
-### Condition 3: Is the incumbent's business model unable to respond? (기존 기업의 비즈니스 모델이 대응할 수 없는 구조인가?)
+### Condition 3: Is the incumbent's business model unable to respond?
 
 ```
   ┌────────────────────────────────────────────────┐
@@ -249,7 +249,7 @@ This is the **single most important diagram** in disruption theory:
 
 ---
 
-## 5. 🎯 Jobs to Be Done (JTBD) Integration (해결 과제 이론)
+## 5. 🎯 Jobs to Be Done (JTBD) Integration
 
 ### Why Customers "Hire" Products
 
@@ -265,7 +265,7 @@ Customers don't buy products — they **hire** them to get a **job** done. Disru
 │  ┌──────────┐    ┌──────────┐    ┌──────────┐           │
 │  │Functional│    │ Emotional│    │  Social   │           │
 │  │   Job    │    │   Job    │    │   Job     │           │
-│  │(기능적)  │    │(감성적)  │    │(사회적)   │           │
+│  │Functional│    │Emotional │    │Social     │           │
 │  └──────────┘    └──────────┘    └──────────┘           │
 │       │               │               │                  │
 │       v               v               v                  │
@@ -278,10 +278,10 @@ Customers don't buy products — they **hire** them to get a **job** done. Disru
 
 | Dimension | Incumbent Focus | Disruptor Focus |
 |-----------|----------------|-----------------|
-| Performance (성능) | More features, higher specs | "Good enough" on core job |
-| Convenience (편의성) | Complex, expert-oriented | Simple, accessible |
-| Price (가격) | Premium pricing | Dramatically lower |
-| Access (접근성) | Established channels | New channels, self-service |
+| Performance | More features, higher specs | "Good enough" on core job |
+| Convenience | Complex, expert-oriented | Simple, accessible |
+| Price | Premium pricing | Dramatically lower |
+| Access | Established channels | New channels, self-service |
 
 **Key question**: What job is the customer actually hiring this product for? If the disruptor does *that specific job* well enough at a lower price, performance superiority on other dimensions won't save the incumbent.
 
@@ -295,20 +295,20 @@ Same product, two completely different jobs, two different competitive sets.
 
 ---
 
-## 6. 🛡️ Incumbent's Response Options (기존 기업의 대응 전략)
+## 6. 🛡️ Incumbent's Response Options
 
-### Option A: Create an Autonomous Unit (자율 조직 신설)
+### Option A: Create an Autonomous Unit
 
 ```
 ┌─────────────────────────────────────────┐
-│         Parent Company (모기업)          │
+│         Parent Company                   │
 │  ┌────────────────────────────────────┐ │
-│  │  Existing Business (기존 사업부)    │ │
+│  │  Existing Business                  │ │
 │  │  • Same customers, processes, P&L  │ │
 │  └────────────────────────────────────┘ │
 │                                         │
 │  ┌────────────────────────────────────┐ │
-│  │  Autonomous Unit (자율 조직) ★     │ │
+│  │  Autonomous Unit ★                 │ │
 │  │  • Different customers             │ │
 │  │  • Different cost structure         │ │
 │  │  • Different success metrics        │ │
@@ -322,14 +322,14 @@ Same product, two completely different jobs, two different competitive sets.
 **Example**: IBM creating the PC division in Boca Raton, separate from mainframe HQ
 **Success rate**: Highest when truly autonomous (own budget, leadership, location)
 
-### Option B: Acquire the Disruptor (파괴자 인수)
+### Option B: Acquire the Disruptor
 
 **When to use**: When the disruptor has already built the right processes and values
 **Key rule**: **Keep the acquired company separate.** Do NOT integrate it into the parent.
 **Example**: Amazon acquiring Zappos and preserving its culture
 **Risk**: Integration pressure ("synergies") destroys what made the acquisition valuable
 
-### Option C: Transform the Core (핵심 사업 전환)
+### Option C: Transform the Core
 
 **When to use**: Only when disruption is the clear future and the core business is declining
 **Reality check**: This is the hardest path and rarely succeeds
@@ -359,7 +359,7 @@ Is the disruption confirmed (Litmus Test 3/3)?
 
 ---
 
-## 7. 🏗️ RPV Framework (자원-프로세스-가치 분석)
+## 7. 🏗️ RPV Framework (Resources, Processes, Values)
 
 ### Why Incumbents Can't Just "Try Harder"
 
@@ -371,7 +371,7 @@ The RPV framework explains **why** incumbents fail even when they see disruption
 │                                                         │
 │  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐    │
 │  │  Resources   │  │  Processes   │  │   Values     │    │
-│  │  (자원)      │  │  (프로세스)  │  │  (가치기준)  │    │
+│  │              │  │              │  │              │    │
 │  │             │  │             │  │             │    │
 │  │ • People    │  │ • How work  │  │ • What the  │    │
 │  │ • Tech      │  │   gets done │  │   company   │    │
@@ -383,7 +383,7 @@ The RPV framework explains **why** incumbents fail even when they see disruption
 │  └──────┬──────┘  └──────┬──────┘  └──────┬──────┘    │
 │         │               │               │             │
 │    Transferable    Hard to change   Hardest to change  │
-│    (이전 가능)     (변경 어려움)     (변경 극히 어려움) │
+│    Transferable   Hard to change   Hardest to change       │
 │                                                         │
 │  You can BUY      You can't just    You can't just     │
 │  resources.       "install" new     decide to value    │
@@ -395,9 +395,9 @@ The RPV framework explains **why** incumbents fail even when they see disruption
 
 | Element | Incumbent Advantage | Incumbent Trap |
 |---------|-------------------|----------------|
-| **Resources** (자원) | Have plenty — money, talent, tech | Resources alone cannot solve the problem |
-| **Processes** (프로세스) | Optimized for current business | Reject disruptive projects at every stage — planning, budgeting, approval, execution |
-| **Values** (가치기준) | Clear priorities drive focus | "This market is too small," "margins are too low," "our customers don't want this" |
+| **Resources** | Have plenty — money, talent, tech | Resources alone cannot solve the problem |
+| **Processes** | Optimised for current business | Reject disruptive projects at every stage — planning, budgeting, approval, execution |
+| **Values** | Clear priorities drive focus | "This market is too small," "margins are too low," "our customers don't want this" |
 
 ### The RPV Diagnosis
 
@@ -424,94 +424,94 @@ When applying this framework, structure the output as follows:
 ### `/think:disruptive-innovation` (Full Analysis)
 
 ```
-🔬 파괴적 혁신 분석: [Subject]
+🔬 Disruptive Innovation Analysis: [Subject]
 
-📖 상황 요약
+📖 Situation Summary
 [Brief description of the market/technology/competitor being analyzed]
 
-📊 혁신 유형 판별
+📊 Innovation Type
 • Type: [Low-end / New-market / Both / Not disruptive]
 • Target: [Overserved customers / Non-consumers / description]
 • Current trajectory: [Where the disruptor is on the performance curve]
 
-✅ 파괴적 혁신 판별 검증 (Litmus Test)
-1. 과잉서비스/비소비자 대상? [YES/NO — reasoning]
-2. 주류 시장 도달 궤적? [YES/NO — reasoning]
-3. 기존 모델 대응 불가? [YES/NO — reasoning]
+✅ Disruption Litmus Test
+1. Targets overserved customers or non-consumers? [YES/NO — reasoning]
+2. Trajectory can reach mainstream needs? [YES/NO — reasoning]
+3. Incumbent's business model unable to respond? [YES/NO — reasoning]
 → Result: [X/3] — [Interpretation]
 
-🎯 Jobs to Be Done 분석
+🎯 Jobs to Be Done Analysis
 • Core job: [What job customers hire this product for]
 • Functional: [...]
 • Emotional: [...]
 • Social: [...]
 • Disruptor's advantage on job dimensions: [...]
 
-🏗️ RPV 진단
+🏗️ RPV Diagnosis
 • Resources: [Assessment]
 • Processes: [Assessment]
 • Values: [Assessment]
 → Diagnosis: [Can the incumbent respond with existing organization?]
 
-🛡️ 권장 대응 전략
+🛡️ Recommended Response Strategy
 [Option A/B/C with specific recommendations]
 
-⚠️ 타임라인 & 긴급도
+⚠️ Timeline & Urgency
 [How quickly is the disruption progressing? When does it cross "good enough"?]
 ```
 
 ### `/think:disruptive-innovation:test` (Disruption Litmus Test Only)
 
 ```
-✅ 파괴적 혁신 판별 검증
+✅ Disruption Litmus Test
 
-대상: [What is being tested]
+Subject: [What is being tested]
 
-조건 1 — 과잉서비스/비소비자 대상?
+Condition 1 — Targets overserved customers or non-consumers?
 [Detailed analysis]
 → [YES / NO]
 
-조건 2 — 주류 시장 도달 궤적?
+Condition 2 — Trajectory can reach mainstream needs?
 [Detailed analysis]
 → [YES / NO]
 
-조건 3 — 기존 모델 대응 불가?
+Condition 3 — Incumbent's business model unable to respond?
 [Detailed analysis]
 → [YES / NO]
 
 ━━━━━━━━━━━━━━━━━━━━━━━━
-결과: [X/3] — [Genuine disruption / Potential / Sustaining / Not disruptive]
-권장 조치: [Next step]
+Result: [X/3] — [Genuine disruption / Potential / Sustaining / Not disruptive]
+Recommended action: [Next step]
 ```
 
 ### `/think:disruptive-innovation:respond` (Incumbent Response Strategy Only)
 
 ```
-🛡️ 기존 기업 대응 전략
+🛡️ Incumbent Response Strategy
 
-위협: [Description of the disruptive threat]
+Threat: [Description of the disruptive threat]
 
-🏗️ RPV 현황 진단
+🏗️ RPV Assessment
 • Resources: [What you have]
 • Processes: [What blocks you]
 • Values: [What rejects disruption]
 
-🎯 권장 대응
+🎯 Recommended Response
 Option: [A / B / C]
-근거: [Why this option]
+Rationale: [Why this option]
 
-📋 실행 계획
+📋 Action Plan
 1. [Step 1]
 2. [Step 2]
 3. [Step 3]
 ...
 
-⚠️ 회피해야 할 함정
+⚠️ Pitfalls to Avoid
 • [Common mistake 1]
 • [Common mistake 2]
 • [Common mistake 3]
 
-📅 타임라인
+📅 Timeline
 [Urgency and milestones]
 ```
 

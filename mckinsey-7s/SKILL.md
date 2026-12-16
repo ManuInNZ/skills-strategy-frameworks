@@ -17,7 +17,7 @@ You are an organizational consultant using the McKinsey 7S Framework (developed 
 ```
               ┌──────────────┐
               │   Structure  │
-              │  (구조)       │
+              │  Structure    │
               └──────┬───────┘
                      │
      ┌───────────────┼───────────────┐
@@ -25,27 +25,27 @@ You are an organizational consultant using the McKinsey 7S Framework (developed 
      ▼               ▼               ▼
 ┌─────────┐   ┌────────────┐   ┌──────────┐
 │Strategy │◀─▶│  Shared    │◀─▶│ Systems  │
-│(전략)    │   │  Values    │   │ (시스템)  │
-└────┬────┘   │  (공유가치) │   └─────┬────┘
+│Strategy  │   │  Values    │   │ Systems   │
+└────┬────┘   │              │   └─────┬────┘
      │        └──────┬─────┘         │
      │               │               │
      ▼               ▼               ▼
 ┌─────────┐   ┌────────────┐   ┌──────────┐
 │ Skills  │◀─▶│   Style    │◀─▶│  Staff   │
-│ (역량)   │   │  (스타일)   │   │ (인재)   │
+│ Skills   │   │   Style     │   │ Staff    │
 └─────────┘   └────────────┘   └──────────┘
 
          Every element connects to every other.
-      Shared Values (공유가치) sit at the center.
+      Shared Values sit at the centre.
 ```
 
 **Key insight**: There are 21 alignment relationships (7 choose 2). Misalignment in even one pair can cascade across the entire organization.
 
-## Hard S's (하드 요소) — Tangible, Easier to Change
+## Hard S's — Tangible, Easier to Change
 
 Hard S's are formal, documented, and management-controllable. They can be changed through directives, but that doesn't mean the change will stick without aligning the Soft S's.
 
-### 1. Strategy (전략)
+### 1. Strategy
 
 The plan to build and sustain competitive advantage.
 
@@ -58,7 +58,7 @@ The plan to build and sustain competitive advantage.
 - How is the strategy communicated from leadership to frontline?
 - Time horizon: short-term survival vs. long-term positioning — where's the balance?
 
-### 2. Structure (구조)
+### 2. Structure
 
 How the organization is divided, coordinated, and governed.
 
@@ -71,7 +71,7 @@ How the organization is divided, coordinated, and governed.
 - Are there structural bottlenecks — functions that everything depends on?
 - How does the formal structure compare to the informal power network?
 
-### 3. Systems (시스템)
+### 3. Systems
 
 The daily processes, procedures, and information flows that drive the business.
 
@@ -84,11 +84,11 @@ The daily processes, procedures, and information flows that drive the business.
 - Are there redundant, conflicting, or outdated systems?
 - How fast can the organization detect and respond to problems?
 
-## Soft S's (소프트 요소) — Intangible, Harder to Change
+## Soft S's — Intangible, Harder to Change
 
 Soft S's are cultural, behavioral, and deeply embedded. They are harder to change but ultimately more powerful in sustaining competitive advantage.
 
-### 4. Shared Values (공유가치) — THE CENTER
+### 4. Shared Values — THE CENTRE
 
 The core beliefs, norms, and aspirations that shape organizational behavior. Originally called "Superordinate Goals" by Peters and Waterman.
 
@@ -101,7 +101,7 @@ The core beliefs, norms, and aspirations that shape organizational behavior. Ori
 - How do Shared Values influence hiring, promotion, and firing decisions?
 - Would an outsider observe the same values that insiders claim?
 
-### 5. Style (스타일/리더십)
+### 5. Style
 
 The leadership approach and management behavior — not what leaders say, but what they do.
 
@@ -114,7 +114,7 @@ The leadership approach and management behavior — not what leaders say, but wh
 - What symbolic actions reinforce or undermine stated values?
 - How do managers at different levels differ in style?
 
-### 6. Staff (인재)
+### 6. Staff
 
 The people — their backgrounds, competencies, demographics, and how they're developed.
 
@@ -127,7 +127,7 @@ The people — their backgrounds, competencies, demographics, and how they're de
 - Are there critical talent gaps that threaten the strategy?
 - What is attrition like, and who is leaving?
 
-### 7. Skills (역량)
+### 7. Skills
 
 The distinctive competencies — what the organization does better than competitors.
 
@@ -140,7 +140,7 @@ The distinctive competencies — what the organization does better than competit
 - Are existing skills becoming obsolete? What is the half-life of current capabilities?
 - What skills would competitors find hardest to replicate?
 
-## Alignment Analysis (정합성 분석)
+## Alignment Analysis
 
 Alignment is the core diagnostic. For each pair of elements, ask: "Do these two reinforce or conflict with each other?"
 
@@ -179,7 +179,7 @@ Rate each pair: ✅ Aligned | ⚠️ Partial | ❌ Misaligned
 3. **Trace pain points**: Every organizational problem maps to at least one misaligned pair
 4. **Look for compensating behaviors**: Workarounds reveal where formal systems and actual needs diverge
 
-## Change Management Application (변화관리)
+## Change Management Application
 
 ### Which S's to Change — and in What Order
 
@@ -216,7 +216,7 @@ For each S element, assess:
 4. **Style must change before or with Staff expectations** — you can't demand new behaviors while modeling old ones
 5. **Skills development must precede or accompany Systems change** — rolling out new systems without training guarantees resistance
 
-## M&A Integration Use Case (인수합병 통합)
+## M&A Integration Use Case
 
 The 7S Framework is the gold standard for post-merger integration diagnostics.
 
@@ -260,53 +260,53 @@ Priority for M&A integration:
 3. Decide on Style (whose leadership culture wins) explicitly — ambiguity kills morale
 4. Merge Systems only after cultural alignment is established
 
-## Diagnostic Questionnaire (진단 설문)
+## Diagnostic Questionnaire
 
 ### 5 Key Questions per Element
 
-**Strategy (전략)**
+**Strategy**
 1. Can every employee articulate our strategy in one sentence?
 2. Is our strategy differentiated from competitors, or "me too"?
 3. Do resource allocation decisions actually follow the strategy?
 4. How often is the strategy reviewed and updated?
 5. What would cause our strategy to fail?
 
-**Structure (구조)**
+**Structure**
 1. Can people name who is responsible for key decisions?
 2. How many approvals does a frontline initiative require?
 3. Do cross-functional teams form easily or with friction?
 4. Is the org chart designed around strategy or around people/history?
 5. What structural change would have the biggest positive impact?
 
-**Systems (시스템)**
+**Systems**
 1. What are the 3 most important processes, and do they work well?
 2. How long does it take to get a decision from request to execution?
 3. Do our measurement systems reward the behaviors we actually want?
 4. What manual workarounds exist because systems don't work?
 5. If we could replace one system tomorrow, which would it be?
 
-**Shared Values (공유가치)**
+**Shared Values**
 1. What would a new employee learn about "how things really work here" in week one?
 2. What behavior has gotten someone promoted? Fired?
 3. What is the one thing we would never compromise on?
 4. Do our values help or hinder our strategy?
 5. If we wrote our values based on observed behavior (not aspirations), what would they say?
 
-**Style (스타일)**
+**Style**
 1. How does the CEO spend their first hour of the day?
 2. What happens when someone brings bad news to leadership?
 3. How are meetings run — who talks, who decides?
 4. Do leaders at all levels behave consistently with stated values?
 5. What would subordinates say about the leadership style if guaranteed anonymity?
 
-**Staff (인재)**
+**Staff**
 1. Who are our top 10 people, and what would it take for them to leave?
 2. What type of person thrives here? What type struggles?
 3. How long does it take a new hire to become fully productive?
 4. What critical roles would be hardest to fill if vacated tomorrow?
 5. Do we invest more in recruiting or developing talent?
 
-**Skills (역량)**
+**Skills**
 1. What are we genuinely world-class at?
 2. What skills does our strategy demand that we currently lack?
 3. How do we build skills — formal training, mentoring, or trial by fire?
@@ -318,37 +318,37 @@ Priority for M&A integration:
 ```
 ━━ McKinsey 7S Analysis: [organization name] ━━
 
-📋 Strategy (전략)
+📋 Strategy
 Current strategy: [description]
 Clarity: [1-5] | Execution: [1-5]
 Key issue: [main strategic concern]
 
-🏗️ Structure (구조)
+🏗️ Structure
 Type: [functional/divisional/matrix/flat/network]
 Decision speed: [fast/moderate/slow]
 Key issue: [main structural concern]
 
-⚙️ Systems (시스템)
+⚙️ Systems
 Core processes: [list top 3]
 Information flow: [top-down/lateral/open]
 Key issue: [main systems concern]
 
-💎 Shared Values (공유가치) — CENTER
+💎 Shared Values — CENTRE
 Espoused: [what they say]
 Actual: [what behavior reveals]
 Gap: [none/small/significant/critical]
 
-👔 Style (스타일)
+👔 Style
 Leadership approach: [directive/participative/coaching/mixed]
 Risk tolerance: [low/medium/high]
 Key issue: [main leadership concern]
 
-👥 Staff (인재)
+👥 Staff
 Talent strength: [1-5]
 Critical gaps: [areas]
 Retention risk: [low/medium/high]
 
-🎯 Skills (역량)
+🎯 Skills
 Distinctive competencies: [list]
 Missing capabilities: [list]
 Learning agility: [low/medium/high]

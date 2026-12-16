@@ -6,269 +6,269 @@ user-invocable: false
 tools: ["Read", "Write", "Edit", "Agent"]
 ---
 
-# Lean Startup Framework (린 스타트업)
+# Lean Startup Framework
 
 > "The only way to win is to learn faster than anyone else." — Eric Ries
 
-## 1. Core Philosophy (핵심 철학)
+## 1. Core Philosophy
 
-**Validated Learning over Intuition (검증된 학습 > 직감)**
+**Validated Learning over Intuition**
 
-린 스타트업은 도요타 린 제조(Lean Manufacturing)의 원칙을 신규 사업과 혁신에 적용한 프레임워크다.
+The Lean Startup applies Toyota's lean manufacturing principles to new ventures and innovation.
 
-### Three Pillars (3대 원칙)
-1. **Validated Learning (검증된 학습)** — 고객으로부터 직접 검증된 학습만이 진짜 진전이다
-2. **Eliminate Waste (낭비 제거)** — 고객이 원하지 않는 것을 만드는 것이 최대 낭비
-3. **Scientific Experimentation (과학적 실험)** — 가설 → 실험 → 측정 → 학습의 반복
+### Three Pillars
+1. **Validated Learning** — only learning validated directly with customers represents real progress
+2. **Eliminate Waste** — building something customers do not want is the greatest waste
+3. **Scientific Experimentation** — repeat the cycle of hypothesis → experiment → measurement → learning
 
-### Key Insight (핵심 통찰)
-- 대부분의 스타트업은 제품을 잘못 만들어서가 아니라, **아무도 원하지 않는 것을 만들어서** 실패한다
-- 불확실성이 높을수록 계획(plan)보다 학습(learn)이 중요하다
-- 실패는 나쁜 것이 아니다 — **빨리 실패하고 빨리 배우는 것(Fail Fast, Learn Fast)**이 핵심
+### Key Insight
+- Most startups fail not because they build a product badly, but because they **build something nobody wants**
+- The greater the uncertainty, the more important learning is than planning
+- Failure is not inherently bad — the key is to **fail fast and learn fast**
 
 ---
 
-## 2. Build-Measure-Learn Loop (구축-측정-학습 루프)
+## 2. Build-Measure-Learn Loop
 
-린 스타트업의 핵심 엔진. 이 피드백 루프를 최대한 빠르게 돌리는 것이 목표다.
+This is the Lean Startup's core engine. The aim is to run this feedback loop as quickly as possible.
 
 ```
     ┌─────────────────────────────────────────────┐
     │                                             │
     │   ╔═══════════╗     PLANNING direction      │
     │   ║  IDEAS    ║ ←───────────────────────┐   │
-    │   ║  (아이디어) ║                         │   │
+    │   ║   IDEA      ║                         │   │
     │   ╚═════╤═════╝                         │   │
     │         │                               │   │
-    │         │  BUILD (구축)                   │   │
+    │         │  BUILD                         │   │
     │         │  • Code MVP                   │   │
     │         │  • Design experiment          │   │
     │         ▼                               │   │
     │   ╔═══════════╗                         │   │
     │   ║ PRODUCT   ║                         │   │
-    │   ║ (제품/MVP) ║                         │   │
+    │   ║ PRODUCT/MVP║                         │   │
     │   ╚═════╤═════╝                         │   │
     │         │                               │   │
-    │         │  MEASURE (측정)                 │   │
+    │         │  MEASURE                       │   │
     │         │  • A/B test                   │   │
     │         │  • Cohort analysis            │   │
     │         ▼                               │   │
     │   ╔═══════════╗                         │   │
     │   ║   DATA    ║                         │   │
-    │   ║  (데이터)  ║                         │   │
+    │   ║   DATA     ║                         │   │
     │   ╚═════╤═════╝                         │   │
     │         │                               │   │
-    │         │  LEARN (학습)                   │   │
+    │         │  LEARN                         │   │
     │         │  • Validate/invalidate        │   │
     │         │  • Pivot or persevere?        │   │
     │         ▼                               │   │
     │   ╔═══════════╗                         │   │
     │   ║ LEARNING  ║─────────────────────────┘   │
-    │   ║  (학습)    ║                             │
+    │   ║  LEARNING  ║                             │
     │   ╚═══════════╝     EXECUTION direction     │
     │                                             │
     └─────────────────────────────────────────────┘
 ```
 
-### CRITICAL: Plan in REVERSE Order (계획은 역순으로!)
+### CRITICAL: Plan in REVERSE Order
 
-| Step | Execution (실행) | Planning (계획) |
+| Step | Execution | Planning |
 |------|------------------|-----------------|
-| 1st  | Build            | **Learn** — 무엇을 배워야 하는가? |
-| 2nd  | Measure          | **Measure** — 어떤 지표로 검증할 것인가? |
-| 3rd  | Learn            | **Build** — 최소한 무엇을 만들면 되는가? |
+| 1st  | Build            | **Learn** — What do we need to learn? |
+| 2nd  | Measure          | **Measure** — Which metric will validate it? |
+| 3rd  | Learn            | **Build** — What is the minimum we need to build? |
 
-> 계획할 때는 Learn → Measure → Build 순서로 생각하고,
-> 실행할 때는 Build → Measure → Learn 순서로 진행한다.
+> When planning, think in the order Learn → Measure → Build.
+> When executing, proceed in the order Build → Measure → Learn.
 
 ---
 
-## 3. MVP — Minimum Viable Product (최소기능제품)
+## 3. MVP — Minimum Viable Product
 
 > "If you're not embarrassed by the first version of your product, you've launched too late." — Reid Hoffman
 
-MVP는 **Build-Measure-Learn 루프를 최소 비용으로 한 바퀴 돌리기 위한 제품**이다.
+An MVP is **a product designed to complete one Build-Measure-Learn cycle at the lowest possible cost**.
 
-### MVP Types (MVP 유형)
+### MVP Types
 
 | Type | Description | When to Use | Example |
 |------|-------------|-------------|---------|
-| **Concierge MVP** (컨시어지) | 자동화 없이 사람이 직접 서비스 수행 | 고객 니즈 자체가 불확실할 때 | Food on the Table — 창업자가 직접 장보기 |
-| **Wizard of Oz MVP** (마법사) | 뒷단은 수동, 앞단은 자동화처럼 보임 | 기술 가능성은 확인됨, 수요가 불확실 | Zappos — 주문 들어오면 직접 신발 구매 |
-| **Landing Page MVP** (랜딩페이지) | 제품 설명 + 가입/결제 버튼만 | 가치 제안(Value Prop) 테스트 | Buffer — 가격 페이지로 수요 측정 |
-| **Video MVP** (영상) | 제품 데모 영상으로 반응 측정 | 복잡한 제품의 컨셉 검증 | Dropbox — 3분 데모 영상으로 대기자 확보 |
-| **Piecemeal MVP** (조합형) | 기존 도구/서비스를 조합해 구현 | 빠른 프로토타입 필요 | Groupon — WordPress + PDF + 이메일 |
-| **Single-Feature MVP** (단일기능) | 핵심 기능 하나만 구현 | 핵심 가치 가설이 명확할 때 | 초기 Twitter — 140자 메시지만 |
+| **Concierge MVP** | A person delivers the service without automation | The customer need itself is uncertain | Food on the Table — the founder shopped for customers |
+| **Wizard of Oz MVP** | The back end is manual but appears automated to users | Technical feasibility is proven, but demand is uncertain | Zappos — bought shoes manually when orders arrived |
+| **Landing Page MVP** | Product description with a sign-up or purchase button | Testing the value proposition | Buffer — measured demand with a pricing page |
+| **Video MVP** | Measure response to a product demonstration video | Validating the concept for a complex product | Dropbox — built a waiting list with a three-minute demo |
+| **Piecemeal MVP** | Combine existing tools and services | A rapid prototype is needed | Groupon — WordPress, PDF and email |
+| **Single-Feature MVP** | Implement only one core feature | The core value hypothesis is clear | Early Twitter — text messages of up to 140 characters |
 
-### MVP Design Principles (MVP 설계 원칙)
-1. **가설 하나에 집중** — MVP 하나당 검증할 가설은 하나
-2. **측정 기준 선정** — MVP 만들기 전에 성공/실패 기준(metric)을 정의
-3. **학습 최적화** — 가장 빨리 배울 수 있는 형태를 선택
-4. **완벽주의 경계** — MVP는 부끄러워야 정상
+### MVP Design Principles
+1. **Focus on one hypothesis** — validate one hypothesis per MVP
+2. **Choose a measure** — define success and failure criteria before building the MVP
+3. **Optimise for learning** — choose the format that enables the fastest learning
+4. **Avoid perfectionism** — an MVP should feel a little embarrassing
 
 ---
 
-## 4. Hypothesis Testing (가설 검증)
+## 4. Hypothesis Testing
 
-### Leap-of-Faith Assumptions (핵심 가정)
+### Leap-of-Faith Assumptions
 
-모든 사업 계획에는 검증되지 않은 가정이 숨어있다. 가장 위험한 두 가지:
+Every business plan contains untested assumptions. The two most dangerous are:
 
-#### Value Hypothesis (가치 가설)
-> "고객이 이 제품/서비스를 **정말로 가치있게** 여기는가?"
+#### Value Hypothesis
+> "Do customers **genuinely value** this product or service?"
 
-- 고객이 사용하는가? (활성 사용률)
-- 대가를 지불하는가? (지불 의향)
-- 다시 돌아오는가? (재방문/재구매율)
+- Do customers use it? (active usage rate)
+- Will they pay for it? (willingness to pay)
+- Do they return? (repeat visit or purchase rate)
 
-#### Growth Hypothesis (성장 가설)
-> "새로운 고객이 **지속적으로 유입**되는가?"
+#### Growth Hypothesis
+> "Are new customers **continuously arriving**?"
 
-- 기존 고객이 추천하는가? (바이럴 계수)
-- 유료 채널이 수지가 맞는가? (CAC < LTV)
-- 제품 사용이 자연스럽게 노출을 만드는가? (네트워크 효과)
+- Do existing customers make referrals? (viral coefficient)
+- Are paid channels profitable? (CAC < LTV)
+- Does product use naturally generate exposure? (network effects)
 
-### Experiment Design (실험 설계)
+### Experiment Design
 
 ```
 ┌──────────────────────────────────────────┐
-│  1. HYPOTHESIS (가설)                     │
-│     "만약 [행동]을 하면, [결과]가 나올     │
-│      것이다. 왜냐하면 [근거]."             │
+│  1. HYPOTHESIS                             │
+│     "If we [action], then [result] will    │
+│      happen because [rationale]."          │
 │                                          │
-│  2. METRIC (측정 지표)                    │
-│     무엇을 측정할 것인가?                  │
-│     성공 기준(threshold)은?               │
+│  2. METRIC                                │
+│     What will we measure?                 │
+│     What is the success threshold?        │
 │                                          │
-│  3. EXPERIMENT (실험)                     │
-│     최소 비용으로 검증할 방법은?            │
-│     MVP 유형 선택                         │
+│  3. EXPERIMENT                            │
+│     How can we validate this at minimum   │
+│     cost? Choose an MVP type.             │
 │                                          │
-│  4. RESULT (결과)                         │
-│     가설 지지 / 기각                       │
+│  4. RESULT                                │
+│     Hypothesis supported / rejected       │
 │     → Persevere / Pivot                  │
 └──────────────────────────────────────────┘
 ```
 
 ---
 
-## 5. Innovation Accounting (혁신 회계)
+## 5. Innovation Accounting
 
-전통적 재무지표(매출, 이익)는 초기 단계에서 무의미하다. 혁신 회계는 **학습의 진전을 측정**한다.
+Traditional financial metrics (revenue, profit) are meaningless in the earliest stages. Innovation accounting **measures learning progress**.
 
-### Three Milestones (3단계 마일스톤)
+### Three Milestones
 
 | Milestone | Name | Description |
 |-----------|------|-------------|
-| **1** | **Establish the Baseline (기준선 수립)** | MVP로 현재 상태의 실제 데이터를 수집. 전환율, 가입률, 수익 등 핵심 지표의 현 수준 파악 |
-| **2** | **Tune the Engine (엔진 튜닝)** | 실험과 최적화를 통해 기준선에서 이상적 목표치로 개선. 한 번에 하나의 변수만 변경 |
-| **3** | **Pivot or Persevere (피벗 또는 지속)** | 충분한 노력 후에도 이상치에 접근하지 못하면 → **피벗**. 개선이 보이면 → **지속** |
+| **1** | **Establish the Baseline** | Use the MVP to collect real data on the current state. Establish current levels for key metrics such as conversion, sign-up and revenue. |
+| **2** | **Tune the Engine** | Improve from the baseline towards the ideal through experiments and optimisation. Change one variable at a time. |
+| **3** | **Pivot or Persevere** | If the ideal remains out of reach after sufficient effort, **pivot**. If improvement is evident, **persevere**. |
 
-### Vanity Metrics vs Actionable Metrics (허영 지표 vs 실행 지표)
+### Vanity Metrics vs Actionable Metrics
 
-| Vanity Metrics (허영 지표) ❌ | Actionable Metrics (실행 지표) ✅ |
+| Vanity Metrics ❌ | Actionable Metrics ✅ |
 |-------------------------------|----------------------------------|
-| 총 가입자 수 | 주간 활성 사용자(WAU) 증가율 |
-| 총 페이지뷰 | 코호트별 전환율 |
-| 총 다운로드 수 | 고객 생애 가치(LTV) |
-| "좋은 느낌" | 구체적 행동 데이터 |
+| Total sign-ups | Growth in weekly active users (WAU) |
+| Total page views | Conversion rate by cohort |
+| Total downloads | Customer lifetime value (LTV) |
+| "Feels good" | Specific behavioural data |
 
-### Actionable Metrics의 3A 기준
-- **Actionable (실행가능)** — 원인-결과가 명확해서 다음 행동을 결정할 수 있는가?
-- **Accessible (접근가능)** — 팀 전체가 쉽게 이해하고 접근할 수 있는가?
-- **Auditable (감사가능)** — 데이터가 실제 사용자 행동에서 나온 것인가?
+### The 3A Criteria for Actionable Metrics
+- **Actionable** — Is cause and effect clear enough to determine the next action?
+- **Accessible** — Can the whole team understand and access the metric easily?
+- **Auditable** — Does the data come from real user behaviour?
 
 ---
 
-## 6. Pivot Types (피벗 유형 10가지)
+## 6. Pivot Types
 
-피벗은 **실패가 아니라 전략적 방향 전환**이다. "한 발은 고정하고, 다른 발로 새 방향을 탐색한다."
+**A pivot is a strategic change of direction, not a failure.** Keep one foot anchored while exploring a new direction with the other.
 
 | # | Pivot Type | Description | Example |
 |---|-----------|-------------|---------|
-| 1 | **Zoom-in (확대)** | 기능 하나가 전체 제품이 됨 | Burbn의 사진 기능 → Instagram |
-| 2 | **Zoom-out (축소)** | 전체 제품이 큰 제품의 기능이 됨 | 단일 기능 → 플랫폼의 일부 |
-| 3 | **Customer Segment (고객군)** | 같은 제품, 다른 고객군으로 전환 | 기업용 → 개인용 또는 그 반대 |
-| 4 | **Customer Need (고객 니즈)** | 같은 고객, 다른 문제 해결 | Potbelly — 골동품점 → 샌드위치점 |
-| 5 | **Platform (플랫폼)** | 앱 → 플랫폼 또는 플랫폼 → 앱 | 단일 서비스 → 마켓플레이스 |
-| 6 | **Business Architecture (사업구조)** | 고마진 소량 ↔ 저마진 대량 | B2B ↔ B2C 전환 |
-| 7 | **Value Capture (수익모델)** | 수익화 방식 변경 | 유료 → 프리미엄, 구독 → 광고 |
-| 8 | **Engine of Growth (성장 엔진)** | 바이럴 ↔ 유료 ↔ 고착성 전환 | 유료 마케팅 → 입소문 모델 |
-| 9 | **Channel (채널)** | 유통/판매 채널 변경 | 직접 판매 → 온라인 → 파트너 |
-| 10 | **Technology (기술)** | 같은 솔루션, 다른 기술로 구현 | 기존 기술 → AI/클라우드 전환 |
+| 1 | **Zoom-in** | One feature becomes the whole product | Burbn's photo feature → Instagram |
+| 2 | **Zoom-out** | The whole product becomes a feature of a larger product | Standalone feature → part of a platform |
+| 3 | **Customer Segment** | Keep the product, change the customer segment | Business-to-consumer → consumer, or vice versa |
+| 4 | **Customer Need** | Keep the customer, solve a different problem | Potbelly — antique shop → sandwich shop |
+| 5 | **Platform** | Change from app to platform, or platform to app | Standalone service → marketplace |
+| 6 | **Business Architecture** | High-margin/low-volume ↔ low-margin/high-volume | B2B ↔ B2C |
+| 7 | **Value Capture** | Change the monetisation approach | Paid → freemium; subscription → advertising |
+| 8 | **Engine of Growth** | Switch between viral, paid and sticky growth | Paid marketing → word of mouth |
+| 9 | **Channel** | Change the distribution or sales channel | Direct sales → online → partners |
+| 10 | **Technology** | Implement the same solution using different technology | Existing technology → AI/cloud |
 
-### Pivot Decision Framework (피벗 의사결정)
+### Pivot Decision Framework
 ```
-현재 전략이 작동하는가?
+Is the current strategy working?
     │
-    ├── YES → Persevere (지속) → 엔진 최적화
+    ├── YES → Persevere → optimise the engine
     │
-    └── NO → 충분히 실험했는가?
+    └── NO → Have we experimented enough?
               │
-              ├── NO → 더 실험 (Iterate)
+              ├── NO → Experiment further (iterate)
               │
               └── YES → PIVOT
-                        → 어떤 유형의 피벗?
-                        → 새로운 가설 수립
-                        → BML 루프 재시작
+                        → Which type of pivot?
+                        → Form a new hypothesis
+                        → Restart the BML loop
 ```
 
 ---
 
-## 7. Three Engines of Growth (3가지 성장 엔진)
+## 7. Three Engines of Growth
 
-모든 비즈니스는 하나의 주된 성장 엔진에 의존한다. 한 번에 **하나의 엔진에 집중**하라.
+Every business relies on one primary engine of growth. **Focus on one engine at a time.**
 
-### Engine 1: Sticky (고착성 엔진)
+### Engine 1: Sticky
 
-> 핵심: 기존 고객을 유지하는 것
-
-| Metric | Formula |
-|--------|---------|
-| **이탈률 (Churn Rate)** | 이탈 고객 / 전체 고객 |
-| **성장 조건** | 신규 고객 확보율 > 이탈률 |
-| **핵심 지표** | 리텐션, DAU/MAU, 재구매율 |
-
-전략: 제품 품질, 고객 경험, 전환 비용 강화
-
-### Engine 2: Viral (바이럴 엔진)
-
-> 핵심: 사용자가 자연스럽게 다른 사용자를 데려오는 것
+> Core idea: retain existing customers.
 
 | Metric | Formula |
 |--------|---------|
-| **바이럴 계수 (Viral Coefficient)** | 기존 사용자 × 초대 수 × 전환율 |
-| **성장 조건** | 바이럴 계수 > 1.0 |
-| **핵심 지표** | 초대율, 공유율, K-factor |
+| **Churn rate** | Customers lost / total customers |
+| **Growth condition** | New customer acquisition rate > churn rate |
+| **Key metrics** | Retention, DAU/MAU, repeat purchase rate |
 
-전략: 제품 내 공유 메커니즘, 네트워크 효과, 추천 인센티브
+Strategy: improve product quality and customer experience, and increase switching costs.
 
-### Engine 3: Paid (유료 엔진)
+### Engine 2: Viral
 
-> 핵심: 돈을 써서 고객을 확보하되, 수지가 맞아야 한다
+> Core idea: users naturally bring in other users.
 
 | Metric | Formula |
 |--------|---------|
-| **CAC (고객획득비용)** | 마케팅 비용 / 신규 고객 수 |
-| **LTV (고객생애가치)** | 평균 매출 × 마진율 × 이용 기간 |
-| **성장 조건** | LTV > CAC (최소 3배 이상 권장) |
-| **핵심 지표** | CAC, LTV, LTV/CAC ratio, Payback period |
+| **Viral coefficient** | Existing users × invitations sent × conversion rate |
+| **Growth condition** | Viral coefficient > 1.0 |
+| **Key metrics** | Invitation rate, sharing rate, K-factor |
 
-전략: 마진 극대화, CAC 절감, 고객 생애 연장
+Strategy: build in-product sharing, network effects and referral incentives.
+
+### Engine 3: Paid
+
+> Core idea: spend money to acquire customers, while keeping the economics viable.
+
+| Metric | Formula |
+|--------|---------|
+| **CAC (customer acquisition cost)** | Marketing costs / number of new customers |
+| **LTV (customer lifetime value)** | Average revenue × margin × customer lifetime |
+| **Growth condition** | LTV > CAC (at least 3× is recommended) |
+| **Key metrics** | CAC, LTV, LTV/CAC ratio, payback period |
+
+Strategy: maximise margins, reduce CAC and extend customer lifetime.
 
 ---
 
 ## 8. Lean Canvas vs Business Model Canvas
 
-### Lean Canvas (Ash Maurya, 린 캔버스)
+### Lean Canvas (Ash Maurya)
 
-린 스타트업에 최적화된 1-page 사업 모델. BMC에서 불확실성이 높은 항목을 대체.
+A one-page business model tailored to lean startups. It replaces the BMC components with the greatest uncertainty.
 
 ```
 ┌──────────────┬──────────────┬──────────────┬──────────────┬──────────────┐
 │  2. PROBLEM  │  4. SOLUTION │  3. UVP      │  9. UNFAIR   │  1. CUSTOMER │
-│  (문제)       │  (솔루션)     │  (고유가치    │   ADVANTAGE  │   SEGMENTS   │
-│              │              │   제안)       │  (경쟁우위)   │  (고객군)     │
+│  PROBLEM     │  SOLUTION    │  UNIQUE VALUE │ UNFAIR       │ CUSTOMER     │
+│              │              │  PROPOSITION  │ ADVANTAGE    │ SEGMENTS     │
 │  Top 3       │  Top 3       │              │              │              │
 │  problems    │  features    │  Single,     │  Can't be    │  Target      │
 │              │              │  clear,      │  easily      │  customers   │
@@ -277,146 +277,146 @@ MVP는 **Build-Measure-Learn 루프를 최소 비용으로 한 바퀴 돌리기 
 │              │              │              │              │  adopters    │
 ├──────────────┼──────────────┴──────────────┼──────────────┼──────────────┤
 │  8. KEY      │  5. CHANNELS                │              │              │
-│   METRICS    │  (채널)                      │              │              │
-│  (핵심지표)   │  Path to customers          │              │              │
+│   METRICS    │  CHANNELS                    │              │              │
+│              │  Path to customers          │              │              │
 ├──────────────┼─────────────────────────────┴──────────────┴──────────────┤
 │  7. COST     │  6. REVENUE STREAMS                                      │
-│  STRUCTURE   │  (수익 흐름)                                               │
-│  (비용 구조)  │  Revenue model, LTV, Revenue, Gross margin               │
+│  COST        │  REVENUE STREAMS                                          │
+│  STRUCTURE   │  Revenue model, LTV, Revenue, Gross margin                │
 └──────────────┴──────────────────────────────────────────────────────────┘
 ```
 
-### Lean Canvas vs BMC (비교)
+### Lean Canvas vs BMC
 
-| Lean Canvas (린 캔버스) | Business Model Canvas (BMC) |
+| Lean Canvas | Business Model Canvas (BMC) |
 |------------------------|---------------------------|
-| Problem (문제) | ← 없음 (BMC에 없는 항목) |
-| Solution (솔루션) | ← 없음 |
-| Key Metrics (핵심지표) | ← 없음 |
-| Unfair Advantage (경쟁우위) | ← 없음 |
-| 없음 → | Key Partners (핵심 파트너) |
-| 없음 → | Key Activities (핵심 활동) |
-| 없음 → | Key Resources (핵심 자원) |
-| 없음 → | Customer Relationships (고객 관계) |
+| Problem | ← Not included in the BMC |
+| Solution | ← Not included |
+| Key Metrics | ← Not included |
+| Unfair Advantage | ← Not included |
+| Not included → | Key Partners |
+| Not included → | Key Activities |
+| Not included → | Key Resources |
+| Not included → | Customer Relationships |
 
-> **언제 Lean Canvas?** — 초기 스타트업, 새 사업, 높은 불확실성
-> **언제 BMC?** — 기존 사업 분석, 파트너/자원이 중요한 모델
+> **When to use the Lean Canvas:** early-stage startups, new ventures and high uncertainty.
+> **When to use the BMC:** analysing an established business or a model where partners and resources matter.
 
 ---
 
-## 9. Output Format (출력 형식)
+## 9. Output Format
 
 ### Full Analysis (`/think:lean-startup`)
 
 ```
-🔬 Lean Startup Analysis: [사업/제품명]
+🔬 Lean Startup Analysis: [Business/product name]
 
-📋 Current Stage (현재 단계)
+📋 Current Stage
 • Problem-Solution Fit / Product-Market Fit / Scale
-• 현재 BML 루프 상태
+• Current state of the BML loop
 
-🎯 Leap-of-Faith Assumptions (핵심 가정)
+🎯 Leap-of-Faith Assumptions
 • Value Hypothesis: ...
 • Growth Hypothesis: ...
 
-🧪 Experiment Design (실험 설계)
+🧪 Experiment Design
 | # | Hypothesis | MVP Type | Metric | Threshold |
 |---|-----------|----------|--------|-----------|
 | 1 | ...       | ...      | ...    | ...       |
 
-📊 Innovation Accounting (혁신 회계)
-• Baseline: 현재 핵심 지표 수준
-• Target: 목표 지표 수준
-• Current trajectory: 피벗 or 지속?
+📊 Innovation Accounting
+• Baseline: current level of key metrics
+• Target: target metric level
+• Current trajectory: pivot or persevere?
 
-🔄 Pivot Assessment (피벗 평가)
-• 검토한 피벗 유형과 근거
+🔄 Pivot Assessment
+• Pivot types considered and rationale
 
-📈 Growth Engine (성장 엔진)
-• 권장 엔진: Sticky / Viral / Paid
-• 핵심 지표 및 목표치
+📈 Growth Engine
+• Recommended engine: Sticky / Viral / Paid
+• Key metrics and targets
 
 📝 Lean Canvas
-[9칸 캔버스]
+[Nine-box canvas]
 
-⚡ Next Actions (다음 행동)
-1. 즉시 실행할 실험
-2. 수집할 데이터
-3. 판단 시점 (pivot-or-persevere meeting 일정)
+⚡ Next Actions
+1. Experiments to run immediately
+2. Data to collect
+3. Decision point (date of the pivot-or-persevere meeting)
 ```
 
 ### MVP Design (`/lean-startup:mvp`)
 
 ```
-🛠️ MVP Design: [제품/서비스명]
+🛠️ MVP Design: [Product/service name]
 
-🎯 Target Hypothesis (검증 가설)
+🎯 Target Hypothesis
 • ...
 
-📐 MVP Specification (MVP 사양)
+📐 MVP Specification
 • Type: [Concierge / Wizard of Oz / Landing Page / ...]
-• Scope: 포함/제외 기능
-• Timeline: 구축 예상 기간
-• Cost: 예상 비용
+• Scope: features included and excluded
+• Timeline: estimated build time
+• Cost: estimated cost
 
-📊 Success Criteria (성공 기준)
+📊 Success Criteria
 | Metric | Baseline | Target | Measurement Method |
 |--------|----------|--------|--------------------|
 
-🏗️ Build Plan (구축 계획)
+🏗️ Build Plan
 1. ...
 2. ...
 
-⚠️ Risks & Mitigations (리스크)
+⚠️ Risks & Mitigations
 • ...
 ```
 
 ### Pivot Decision (`/lean-startup:pivot`)
 
 ```
-🔄 Pivot-or-Persevere Decision: [사업/제품명]
+🔄 Pivot-or-Persevere Decision: [Business/product name]
 
-📊 Current Performance (현재 성과)
+📊 Current Performance
 | Metric | Baseline | Current | Target | Gap |
 |--------|----------|---------|--------|-----|
 
-🧪 Experiments Conducted (수행한 실험)
+🧪 Experiments Conducted
 | # | What we tried | What we learned | Impact |
 |---|--------------|-----------------|--------|
 
-🔍 Analysis (분석)
-• 개선 추세가 있는가?
-• 남은 실험 옵션이 있는가?
-• 핵심 가정이 유효한가?
+🔍 Analysis
+• Is there a trend of improvement?
+• Are there experiments left to try?
+• Are the core assumptions still valid?
 
-⚖️ Recommendation (권고)
+⚖️ Recommendation
 • **PERSEVERE** / **PIVOT**
-• 근거: ...
+• Rationale: ...
 
-🔄 If Pivot (피벗 시)
+🔄 If Pivot
 • Recommended pivot type: ...
 • New hypothesis: ...
 • New MVP plan: ...
 
-📅 Next Review Date (다음 검토일)
+📅 Next Review Date
 • ...
 ```
 
 ---
 
-## 10. Sub-commands (하위 명령)
+## 10. Sub-commands
 
 | Command | Description |
 |---------|-------------|
-| `/think:lean-startup` | Full Lean Startup analysis — 전체 분석 (가설, 실험, 회계, 캔버스) |
-| `/lean-startup:mvp` | Design an MVP — MVP 설계 (유형 선택, 성공 기준, 구축 계획) |
-| `/lean-startup:pivot` | Pivot-or-persevere decision — 피벗 의사결정 (성과 분석, 실험 리뷰, 권고) |
+| `/think:lean-startup` | Full Lean Startup analysis — hypotheses, experiments, accounting and canvas |
+| `/lean-startup:mvp` | Design an MVP — select type, define success criteria and create a build plan |
+| `/lean-startup:pivot` | Pivot-or-persevere decision — performance analysis, experiment review and recommendation |
 
 ---
 
-## References (참고 문헌)
+## References
 
 - Eric Ries, *The Lean Startup* (2011)
-- Ash Maurya, *Running Lean* (2012) — Lean Canvas 원저
+- Ash Maurya, *Running Lean* (2012) — original Lean Canvas
 - Steve Blank, *The Four Steps to the Epiphany* (2005) — Customer Development
-- Eric Ries, *The Startup Way* (2017) — 대기업 적용
+- Eric Ries, *The Startup Way* (2017) — application in large organisations

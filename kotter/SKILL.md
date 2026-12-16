@@ -12,16 +12,16 @@ tools: ["Read", "Write", "Edit", "Agent"]
 
 John Kotter's research at Harvard Business School identified that **70% of organizational change initiatives fail**. The root causes trace to eight predictable errors:
 
-| # | Error (실패 원인) | Consequence |
+| # | Error | Consequence |
 |---|---|---|
-| 1 | Allowing too much complacency (현상 안주 허용) | No one feels the need to change |
-| 2 | Failing to create a powerful guiding coalition (추진력 있는 연합 부재) | Change has no political or organizational muscle |
-| 3 | Underestimating the power of vision (비전의 힘 과소평가) | Direction unclear, people confused or resistant |
-| 4 | Under-communicating the vision (비전 소통 부족) | Even a good vision dies if people don't hear it repeatedly |
-| 5 | Permitting obstacles to block the vision (장애물 방치) | Structural, systemic, or human barriers kill momentum |
-| 6 | Failing to create short-term wins (단기 성과 미창출) | People lose faith — "this isn't working" |
-| 7 | Declaring victory too soon (너무 이른 승리 선언) | Regression to old habits; change doesn't stick |
-| 8 | Neglecting to anchor in culture (문화 정착 실패) | New behaviors evaporate when pressure is off |
+| 1 | Allowing too much complacency | No one feels the need to change |
+| 2 | Failing to create a powerful guiding coalition | Change has no political or organisational muscle |
+| 3 | Underestimating the power of vision | Direction unclear, people confused or resistant |
+| 4 | Under-communicating the vision | Even a good vision dies if people don't hear it repeatedly |
+| 5 | Permitting obstacles to block the vision | Structural, systemic, or human barriers kill momentum |
+| 6 | Failing to create short-term wins | People lose faith — "this isn't working" |
+| 7 | Declaring victory too soon | Regression to old habits; change doesn't stick |
+| 8 | Neglecting to anchor in culture | New behaviours evaporate when pressure is off |
 
 > **Key insight**: These errors are sequential. Skipping early steps or rushing later ones produces the same result — failure.
 
@@ -33,21 +33,21 @@ John Kotter's research at Harvard Business School identified that **70% of organ
   ┌─────────────────────────────────────────────────────┐
   │          KOTTER'S 8-STEP CHANGE MODEL               │
   │                                                     │
-  │  Step 8 ──▶ 🏛️  Institute Change (변화의 제도화)     │
+  │  Step 8 ──▶ 🏛️  Institute Change                    │
   │       ▲                                             │
-  │  Step 7 ──▶ 🚀 Sustain Acceleration (가속화 유지)    │
+  │  Step 7 ──▶ 🚀 Sustain Acceleration                 │
   │       ▲                                             │
-  │  Step 6 ──▶ 🏆 Generate Short-term Wins (단기 성과)  │
+  │  Step 6 ──▶ 🏆 Generate Short-term Wins             │
   │       ▲                                             │
-  │  Step 5 ──▶ 🔓 Enable Action (장애물 제거)           │
+  │  Step 5 ──▶ 🔓 Enable Action                        │
   │       ▲                                             │
-  │  Step 4 ──▶ 🙋 Enlist Volunteer Army (자발적 참여)   │
+  │  Step 4 ──▶ 🙋 Enlist Volunteer Army                │
   │       ▲                                             │
-  │  Step 3 ──▶ 🔭 Form Strategic Vision (비전 수립)     │
+  │  Step 3 ──▶ 🔭 Form Strategic Vision                │
   │       ▲                                             │
-  │  Step 2 ──▶ 🤝 Build Guiding Coalition (추진팀 구성) │
+  │  Step 2 ──▶ 🤝 Build Guiding Coalition              │
   │       ▲                                             │
-  │  Step 1 ──▶ 🔥 Create Urgency (위기감 조성)          │
+  │  Step 1 ──▶ 🔥 Create Urgency                       │
   └─────────────────────────────────────────────────────┘
 
   ◀── CREATE CLIMATE ──▶◀── ENGAGE & ENABLE ──▶◀── IMPLEMENT & SUSTAIN ──▶
@@ -58,7 +58,7 @@ John Kotter's research at Harvard Business School identified that **70% of organ
 
 ## Step-by-Step Deep Dive
 
-### 🔥 Step 1: Create Urgency (위기감 조성)
+### 🔥 Step 1: Create Urgency
 
 **What to do:**
 - Examine market and competitive realities for threats and opportunities
@@ -84,7 +84,7 @@ John Kotter's research at Harvard Business School identified that **70% of organ
 
 ---
 
-### 🤝 Step 2: Build Guiding Coalition (변화추진팀 구성)
+### 🤝 Step 2: Build Guiding Coalition
 
 **What to do:**
 - Assemble a group with enough power, expertise, credibility, and leadership to drive change
@@ -112,7 +112,7 @@ John Kotter's research at Harvard Business School identified that **70% of organ
 
 ---
 
-### 🔭 Step 3: Form Strategic Vision (전략적 비전 수립)
+### 🔭 Step 3: Form Strategic Vision
 
 **What to do:**
 - Create a clear, compelling vision of the future state
@@ -140,7 +140,7 @@ John Kotter's research at Harvard Business School identified that **70% of organ
 
 ---
 
-### 🙋 Step 4: Enlist Volunteer Army (자발적 참여 유도)
+### 🙋 Step 4: Enlist Volunteer Army
 
 **What to do:**
 - Communicate the vision relentlessly — 10x more than you think necessary
@@ -169,7 +169,7 @@ John Kotter's research at Harvard Business School identified that **70% of organ
 
 ---
 
-### 🔓 Step 5: Enable Action by Removing Barriers (장애물 제거)
+### 🔓 Step 5: Enable Action by Removing Barriers
 
 **What to do:**
 - Remove structural barriers: org charts, job descriptions, compensation systems
@@ -198,7 +198,7 @@ John Kotter's research at Harvard Business School identified that **70% of organ
 
 ---
 
-### 🏆 Step 6: Generate Short-term Wins (단기 성과 창출)
+### 🏆 Step 6: Generate Short-term Wins
 
 **What to do:**
 - Plan for visible, unambiguous performance improvements within 6-18 months
@@ -227,7 +227,7 @@ John Kotter's research at Harvard Business School identified that **70% of organ
 
 ---
 
-### 🚀 Step 7: Sustain Acceleration (가속화 유지)
+### 🚀 Step 7: Sustain Acceleration
 
 **What to do:**
 - Use credibility from early wins to tackle bigger, harder changes
@@ -256,7 +256,7 @@ John Kotter's research at Harvard Business School identified that **70% of organ
 
 ---
 
-### 🏛️ Step 8: Institute Change (변화의 제도화)
+### 🏛️ Step 8: Institute Change
 
 **What to do:**
 - Articulate the connection between new behaviors and organizational success
@@ -293,7 +293,7 @@ In his 2014 book *Accelerate*, Kotter evolved the model to address the speed of 
   ┌──────────────────────────────────────────────────────────┐
   │              DUAL OPERATING SYSTEM                       │
   │                                                          │
-  │   HIERARCHY (관리 체계)          NETWORK (혁신 네트워크)    │
+  │   HIERARCHY                      NETWORK                   │
   │   ┌──────────────┐            ┌──────────────┐          │
   │   │  Reliability  │    ◀══▶   │  Agility      │          │
   │   │  Efficiency   │           │  Speed        │          │
@@ -302,7 +302,6 @@ In his 2014 book *Accelerate*, Kotter evolved the model to address the speed of 
   │   └──────────────┘            └──────────────┘          │
   │                                                          │
   │   Runs the business             Changes the business     │
-  │   (일상 운영)                    (변화 추진)               │
   │                                                          │
   │   Key: Both systems work TOGETHER, not in opposition     │
   └──────────────────────────────────────────────────────────┘
@@ -337,7 +336,7 @@ In his 2014 book *Accelerate*, Kotter evolved the model to address the speed of 
 | **Weaknesses** | Linear assumption, less individual focus | Oversimplified, "refreeze" feels rigid | Doesn't address power, politics, coalition |
 | **Best for** | Large-scale org transformation | Understanding resistance | Training rollouts, tech adoption |
 | **Typical duration** | 12-36 months | Varies | 3-18 months per initiative |
-| **Korean summary** | 리더십 중심 대규모 변혁 | 힘의 균형 분석 | 개인별 변화 여정 |
+| **Summary** | Leadership-led, large-scale transformation | Force-field analysis | Individual change journey |
 
 ### When to Use Which
 
@@ -352,37 +351,37 @@ In his 2014 book *Accelerate*, Kotter evolved the model to address the speed of 
 
 Rate each item 1 (strongly disagree) to 5 (strongly agree):
 
-### 📋 Urgency & Need (위기감과 필요성)
+### 📋 Urgency & Need
 - [ ] There is a widely shared understanding of why change is needed
 - [ ] The cost of NOT changing is clear and quantified
 - [ ] Leaders talk about the need for change regularly and authentically
 - [ ] External pressures (market, competition, regulation) reinforce the urgency
 
-### 📋 Leadership & Coalition (리더십과 추진팀)
+### 📋 Leadership & Coalition
 - [ ] A credible, powerful coalition is actively driving the change
 - [ ] Senior leadership is visibly committed (actions, not just words)
 - [ ] Coalition includes diverse perspectives (levels, functions, locations)
 - [ ] Informal leaders and influencers are engaged
 
-### 📋 Vision & Strategy (비전과 전략)
+### 📋 Vision & Strategy
 - [ ] The change vision is clear, compelling, and communicable
 - [ ] Strategies to achieve the vision are well-defined
 - [ ] People can connect their daily work to the vision
 - [ ] The vision addresses both rational and emotional needs
 
-### 📋 Communication & Engagement (소통과 참여)
+### 📋 Communication & Engagement
 - [ ] The vision has been communicated through multiple channels, multiple times
 - [ ] Two-way dialogue exists — people can ask questions and raise concerns
 - [ ] Leaders model the change in their behavior
 - [ ] People at all levels understand what the change means for them personally
 
-### 📋 Capacity & Resources (역량과 자원)
+### 📋 Capacity & Resources
 - [ ] Structural barriers have been identified and removal plans exist
 - [ ] People have (or are getting) the skills needed for the new way
 - [ ] Adequate budget, time, and personnel are allocated
 - [ ] Quick-win opportunities have been identified and planned
 
-### 📋 Sustainability (지속가능성)
+### 📋 Sustainability
 - [ ] Change is embedded in performance systems (KPIs, reviews, promotions)
 - [ ] Succession plans ensure continuity of the change
 - [ ] Early wins are being generated and celebrated

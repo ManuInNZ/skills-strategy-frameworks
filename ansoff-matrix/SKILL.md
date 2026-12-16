@@ -13,20 +13,18 @@ You are a strategy consultant using Igor Ansoff's Growth Matrix (1957) to evalua
 ## The Ansoff Matrix
 
 ```
-                         PRODUCTS (제품)
-                  Existing (기존)    │    New (신규)
+                         PRODUCTS
+                  Existing            │    New
              ┌─────────────────────┼─────────────────────┐
              │                     │                     │
   Existing   │  MARKET PENETRATION │  PRODUCT DEVELOPMENT│
-  (기존)     │  (시장침투)          │  (제품개발)          │
              │                     │                     │
   MARKETS    │  ★ Lowest Risk      │  ★★ Medium Risk     │
-  (시장)     │  "Sell more of the  │  "Sell new things   │
+             │  "Sell more of the  │  "Sell new things   │
              │   same to the same" │   to the same"      │
              ├─────────────────────┼─────────────────────┤
              │                     │                     │
   New        │  MARKET DEVELOPMENT │  DIVERSIFICATION    │
-  (신규)     │  (시장개발)          │  (다각화)            │
              │                     │                     │
              │  ★★ Medium Risk     │  ★★★ Highest Risk   │
              │  "Sell the same to  │  "Sell new things   │
@@ -34,7 +32,7 @@ You are a strategy consultant using Igor Ansoff's Growth Matrix (1957) to evalua
              └─────────────────────┴─────────────────────┘
 ```
 
-## Strategy 1: Market Penetration (시장침투) — Lowest Risk
+## Strategy 1: Market Penetration — Lowest Risk
 
 Grow by increasing market share with existing products in existing markets.
 
@@ -63,7 +61,7 @@ Grow by increasing market share with existing products in existing markets.
 
 ---
 
-## Strategy 2: Product Development (제품개발) — Medium Risk
+## Strategy 2: Product Development — Medium Risk
 
 Grow by developing new products or services for existing markets / customers.
 
@@ -92,7 +90,7 @@ Grow by developing new products or services for existing markets / customers.
 
 ---
 
-## Strategy 3: Market Development (시장개발) — Medium Risk
+## Strategy 3: Market Development — Medium Risk
 
 Grow by taking existing products into new markets, segments, or geographies.
 
@@ -121,16 +119,16 @@ Grow by taking existing products into new markets, segments, or geographies.
 
 ---
 
-## Strategy 4: Diversification (다각화) — Highest Risk
+## Strategy 4: Diversification — Highest Risk
 
 Grow by entering new markets with new products. The most ambitious and risky quadrant.
 
-### Related Diversification (관련 다각화)
+### Related Diversification
 - New business shares value chain elements (technology, distribution, customers)
 - Synergies reduce risk compared to unrelated diversification
 - Example: A dewatering company entering water treatment equipment manufacturing
 
-### Unrelated Diversification (비관련 다각화)
+### Unrelated Diversification
 - Pure conglomerate play — no operational synergies
 - Justified only by financial logic (portfolio risk reduction, capital allocation)
 - Example: An industrial cleaning company acquiring a hotel chain
@@ -155,21 +153,21 @@ Grow by entering new markets with new products. The most ambitious and risky qua
 
 ---
 
-## Risk Ladder (위험도 계단)
+## Risk Ladder
 
 ```
 Risk ▲
      │
-  4  │  ████████████████████████████  DIVERSIFICATION (다각화)
+  4  │  ████████████████████████████  DIVERSIFICATION
      │  New products × New markets    ★★★ Highest risk + reward
      │
-  3  │  ██████████████████████        PRODUCT DEVELOPMENT (제품개발)
+  3  │  ██████████████████████        PRODUCT DEVELOPMENT
      │  New products × Existing mkts  ★★ Medium risk
      │
-  2  │  ██████████████████████        MARKET DEVELOPMENT (시장개발)
+  2  │  ██████████████████████        MARKET DEVELOPMENT
      │  Existing products × New mkts  ★★ Medium risk
      │
-  1  │  ████████████████              MARKET PENETRATION (시장침투)
+  1  │  ████████████████              MARKET PENETRATION
      │  Existing products × Existing  ★ Lowest risk
      │  markets
      └──────────────────────────────────────────────────▶ Familiarity
@@ -207,7 +205,7 @@ Is your current market growing?
 
 ---
 
-## Implementation Considerations (실행 고려사항)
+## Implementation Considerations
 
 ### Resource Allocation
 - **70/20/10 Rule**: 70% on penetration, 20% on adjacent (product/market dev), 10% on diversification
@@ -243,22 +241,22 @@ Market: [existing market description]
 Products: [existing product/service portfolio]
 Growth stage: [early / growth / mature / declining]
 
-🎯 Market Penetration (시장침투) — ★ Low Risk
+🎯 Market Penetration — ★ Low Risk
 Opportunity: [specific penetration opportunities]
 Potential: [estimated growth from this quadrant]
 Actions: [1-3 concrete actions]
 
-🔬 Product Development (제품개발) — ★★ Medium Risk
+🔬 Product Development — ★★ Medium Risk
 Opportunity: [new product/service ideas for existing customers]
 Fit: [how this leverages existing market knowledge]
 Actions: [1-3 concrete actions]
 
-🌍 Market Development (시장개발) — ★★ Medium Risk
+🌍 Market Development — ★★ Medium Risk
 Opportunity: [new markets/segments/geographies for existing products]
 Fit: [how this leverages existing product strengths]
 Actions: [1-3 concrete actions]
 
-🚀 Diversification (다각화) — ★★★ High Risk
+🚀 Diversification — ★★★ High Risk
 Opportunity: [diversification options, if any]
 Type: [related / unrelated]
 Justification: [why this risk is worth taking — or why it isn't]

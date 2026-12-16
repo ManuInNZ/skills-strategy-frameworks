@@ -33,34 +33,34 @@ Determine industry attractiveness and profitability:
                     └─────────────────┘
 ```
 
-### Force 1: Competitive Rivalry (산업 내 경쟁)
+### Force 1: Competitive Rivalry
 - Number and balance of competitors
 - Industry growth rate
 - Fixed costs / storage costs
 - Product differentiation
 - Exit barriers
 
-### Force 2: Threat of New Entrants (신규 진입 위협)
+### Force 2: Threat of New Entrants
 - Economies of scale
 - Capital requirements
 - Access to distribution
 - Government policy / licensing
 - Brand loyalty / switching costs
 
-### Force 3: Bargaining Power of Suppliers (공급자 교섭력)
+### Force 3: Bargaining Power of Suppliers
 - Number of suppliers
 - Unique inputs
 - Switching costs
 - Forward integration threat
 
-### Force 4: Bargaining Power of Buyers (구매자 교섭력)
+### Force 4: Bargaining Power of Buyers
 - Number of buyers
 - Order size importance
 - Product differentiation
 - Price sensitivity
 - Backward integration threat
 
-### Force 5: Threat of Substitutes (대체재 위협)
+### Force 5: Threat of Substitutes
 - Availability of close substitutes
 - Price-performance of substitutes
 - Switching costs

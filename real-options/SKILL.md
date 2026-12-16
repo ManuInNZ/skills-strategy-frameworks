@@ -6,11 +6,11 @@ user-invocable: false
 tools: ["Read", "Write", "Edit", "Agent"]
 ---
 
-# Real Options Analysis (실물옵션 분석)
+# Real Options Analysis
 
 > "In an uncertain world, the value of being able to change your mind is enormous."
 
-## 1. Why NPV Alone Fails — The "Now or Never" Fallacy (전통 NPV의 한계)
+## 1. Why NPV Alone Fails — The "Now or Never" Fallacy
 
 Traditional Net Present Value (NPV) analysis assumes a **binary, irreversible decision**: invest now or never. This "now or never" framing systematically undervalues investments in uncertain environments because it:
 
@@ -26,7 +26,7 @@ Traditional Net Present Value (NPV) analysis assumes a **binary, irreversible de
 
 ---
 
-## 2. Financial Options Analogy (금융옵션과의 유추)
+## 2. Financial Options Analogy
 
 Real options borrow directly from financial option theory:
 
@@ -39,16 +39,16 @@ Real options borrow directly from financial option theory:
 | Risk-free rate (r) | Time value of money | Cost of deferral |
 | Dividends | Lost cash flows from waiting | Revenue foregone by not acting now |
 
-**Call option** (콜옵션) = Right to invest / expand / enter
-**Put option** (풋옵션) = Right to abandon / exit / sell
+**Call option** = Right to invest / expand / enter
+**Put option** = Right to abandon / exit / sell
 
 **Key parallel**: Just as you would never exercise a call option early on a non-dividend-paying stock (because waiting preserves optionality), you should not rush irreversible investments when waiting costs are low and uncertainty is high.
 
 ---
 
-## 3. Types of Real Options (실물옵션의 유형)
+## 3. Types of Real Options
 
-### 3.1 Option to Defer (연기 옵션)
+### 3.1 Option to Defer
 
 > "Wait and see" — delay commitment until uncertainty resolves.
 
@@ -59,7 +59,7 @@ Real options borrow directly from financial option theory:
 
 **Value driver**: The longer you can wait (T) and the higher the uncertainty (σ), the more valuable this option becomes.
 
-### 3.2 Option to Expand (확장 옵션)
+### 3.2 Option to Expand
 
 > "Start small, scale big" — invest in capacity to grow if demand materializes.
 
@@ -70,7 +70,7 @@ Real options borrow directly from financial option theory:
 
 **Value driver**: Platform investments that reduce future expansion costs create valuable expansion options.
 
-### 3.3 Option to Contract (축소 옵션)
+### 3.3 Option to Contract
 
 > "Scale down gracefully" — reduce operations if conditions deteriorate.
 
@@ -81,7 +81,7 @@ Real options borrow directly from financial option theory:
 
 **Value driver**: Flexible cost structures (variable vs. fixed) create contraction options.
 
-### 3.4 Option to Abandon (포기 옵션)
+### 3.4 Option to Abandon
 
 > "Cut losses and recover value" — exit and salvage what you can.
 
@@ -92,7 +92,7 @@ Real options borrow directly from financial option theory:
 
 **Value driver**: Higher salvage value = more valuable abandonment option. Choose liquid, standard assets over illiquid, custom ones when uncertainty is high.
 
-### 3.5 Option to Switch (전환 옵션)
+### 3.5 Option to Switch
 
 > "Pivot inputs or outputs" — change what you use or what you produce.
 
@@ -103,7 +103,7 @@ Real options borrow directly from financial option theory:
 
 **Value driver**: Flexibility premium — the cost difference between a flexible asset and a rigid one is the option premium.
 
-### 3.6 Growth Option (성장 옵션)
+### 3.6 Growth Option
 
 > "Plant seeds for the future" — today's investment unlocks tomorrow's opportunities.
 
@@ -114,7 +114,7 @@ Real options borrow directly from financial option theory:
 
 **Value driver**: Network effects, learning curves, and strategic positioning that make future investments cheaper or more valuable.
 
-### 3.7 Staging Option (단계적 투자 옵션)
+### 3.7 Staging Option
 
 > "Invest in phases, not all at once" — gate each stage on new information.
 
@@ -127,9 +127,9 @@ Real options borrow directly from financial option theory:
 
 ---
 
-## 4. Valuation Approaches (가치평가 방법)
+## 4. Valuation Approaches
 
-### 4.1 Decision Tree Analysis (의사결정나무)
+### 4.1 Decision Tree Analysis
 
 The most intuitive approach. Map out decisions and uncertainties chronologically.
 
@@ -156,7 +156,7 @@ Investment Decision
 
 **Insight**: The pilot approach has nearly the same expected value as immediate full investment, but the maximum downside is -50M instead of -300M. The option value is in the *asymmetry*.
 
-### 4.2 Black-Scholes Analogy (블랙-숄즈 유추)
+### 4.2 Black-Scholes Analogy
 
 For quick estimation, map real option parameters to Black-Scholes:
 
@@ -176,7 +176,7 @@ Where:
 
 **Limitations**: Assumes European option (exercise only at expiry), continuous trading, known volatility. Real options violate all of these. Use as directional guidance, not precise valuation.
 
-### 4.3 Binomial Model — Simplified (이항모형 — 간소화)
+### 4.3 Binomial Model — Simplified
 
 More flexible than Black-Scholes. Models the project value as moving up or down each period.
 
@@ -211,17 +211,17 @@ Option value = e^(-rΔt) × [p × C_up + (1-p) × C_down]
 Option value = max(exercise value, continuation value)
 ```
 
-### 4.4 Qualitative Scoring (정성적 평가)
+### 4.4 Qualitative Scoring
 
 When precise numbers are unavailable, score options qualitatively:
 
 | Factor | Low (1) | Medium (3) | High (5) |
 |:---|:---|:---|:---|
-| Uncertainty level (불확실성) | Predictable | Moderate range | Wide range of outcomes |
-| Management flexibility (경영 유연성) | Locked in | Some adjustment possible | Full pivot capability |
-| Time to decide (의사결정 시간) | Must decide now | Months | Years |
-| Information arrival rate (정보 유입 속도) | No new info expected | Gradual | Key milestones coming |
-| Reversibility (가역성) | Irreversible | Partially reversible | Fully reversible |
+| Uncertainty level | Predictable | Moderate range | Wide range of outcomes |
+| Management flexibility | Locked in | Some adjustment possible | Full pivot capability |
+| Time to decide | Must decide now | Months | Years |
+| Information arrival rate | No new information expected | Gradual | Key milestones coming |
+| Reversibility | Irreversible | Partially reversible | Fully reversible |
 
 **Total score 15-25**: Real options thinking adds significant value — invest in flexibility.
 **Total score 8-14**: Moderate option value — consider staged approaches.
@@ -229,7 +229,7 @@ When precise numbers are unavailable, score options qualitatively:
 
 ---
 
-## 5. When to Use Real Options vs. Traditional NPV (판단 기준)
+## 5. When to Use Real Options vs. Traditional NPV
 
 ### Use Real Options When:
 
@@ -263,9 +263,9 @@ Low Uncertainty    │  Standard NPV   │  NPV + minor    │
 
 ---
 
-## 6. Practical Application (실무 적용)
+## 6. Practical Application
 
-### 6.1 Stage-Gate Process (단계별 관문 프로세스)
+### 6.1 Stage-Gate Process
 
 Structure investments as a series of gates, each requiring explicit approval:
 
@@ -283,7 +283,7 @@ Gate 4: Post-Launch Review → Commit: Optimization or exit
 3. What is the cost to continue to the next gate?
 4. What do we gain by waiting vs. proceeding now?
 
-### 6.2 Pilot Projects as Options (파일럿 = 옵션 매입)
+### 6.2 Pilot Projects as Options
 
 A pilot project is literally purchasing a call option:
 
@@ -297,7 +297,7 @@ A pilot project is literally purchasing a call option:
 - Set clear success/failure criteria before starting
 - Define the decision rule: "If X metric exceeds Y threshold, proceed to full scale"
 
-### 6.3 Partnerships and JVs as Options (파트너십 = 옵션)
+### 6.3 Partnerships and JVs as Options
 
 Joint ventures and partnerships create options by:
 - **Limiting downside**: Share investment cost and risk
@@ -309,7 +309,7 @@ Joint ventures and partnerships create options by:
 - Buyout option at pre-agreed valuation formula
 - Exit provisions with asset division terms
 
-### 6.4 Contractual Options in Operations (계약상 옵션)
+### 6.4 Contractual Options in Operations
 
 Embed real options in operational contracts:
 - **Lease vs. buy** — leasing preserves the option to exit (abandonment option)
@@ -319,35 +319,35 @@ Embed real options in operational contracts:
 
 ---
 
-## 7. Output Format (분석 결과 형식)
+## 7. Output Format
 
 ### Full Analysis (`/think:real-options`)
 
 ```
-🎯 투자 개요 (Investment Overview)
-  - 투자 대상 및 배경
-  - 총 투자 규모 및 시간 프레임
+🎯 Investment Overview
+  - Investment subject and context
+  - Total investment and timeframe
 
-📊 전통 NPV 분석 (Traditional NPV)
+📊 Traditional NPV Analysis
   - Base case NPV
-  - 민감도 분석 (sensitivity)
-  - NPV 한계점 in this context
+  - Sensitivity analysis
+  - Limitations of NPV in this context
 
-🔍 내재 옵션 식별 (Embedded Options Identified)
+🔍 Embedded Options Identified
   - Type, description, estimated value for each option
   - Option interaction effects
 
-💰 옵션 가치평가 (Option Valuation)
+💰 Option Valuation
   - Quantitative (decision tree or binomial) where data permits
   - Qualitative scoring where data is insufficient
   - Expanded NPV = Traditional NPV + Option Value
 
-📐 전략적 시사점 (Strategic Implications)
+📐 Strategic Implications
   - Optimal timing and staging
   - Key uncertainties to monitor
   - Trigger points for each option
 
-✅ 권고사항 (Recommendations)
+✅ Recommendations
   - Invest / Defer / Pilot / Restructure / Pass
   - Specific next steps with gate criteria
   - Risk management actions
@@ -356,39 +356,39 @@ Embed real options in operational contracts:
 ### Option Identification (`/real-options:identify`)
 
 ```
-🔍 내재 옵션 맵 (Embedded Options Map)
+🔍 Embedded Options Map
 
 For each identified option:
-  📌 옵션 유형: [Defer/Expand/Contract/Abandon/Switch/Growth/Staging]
-  📋 설명: What the option is and how it works
-  ⏰ 만기: When the option expires
-  💵 행사가: What it costs to exercise
-  📈 가치 동인: What drives option value up/down
-  🎚️ 정성 평가: [Low / Medium / High] value
+  📌 Option type: [Defer/Expand/Contract/Abandon/Switch/Growth/Staging]
+  📋 Description: What the option is and how it works
+  ⏰ Expiry: When the option expires
+  💵 Exercise cost: What it costs to exercise
+  📈 Value drivers: What drives option value up or down
+  🎚️ Qualitative assessment: [Low / Medium / High] value
 ```
 
 ### Qualitative Valuation (`/real-options:value`)
 
 ```
-💰 옵션 정성 가치평가 (Qualitative Option Valuation)
+💰 Qualitative Option Valuation
 
 Scoring matrix for each option:
-  불확실성 (Uncertainty):        [1-5] — justification
-  경영 유연성 (Flexibility):     [1-5] — justification
-  의사결정 시간 (Time):          [1-5] — justification
-  정보 유입 (Info arrival):      [1-5] — justification
-  가역성 (Reversibility):        [1-5] — justification
+  Uncertainty:                  [1-5] — justification
+  Management flexibility:       [1-5] — justification
+  Time to decide:               [1-5] — justification
+  Information arrival:          [1-5] — justification
+  Reversibility:                [1-5] — justification
   ─────────────────────────
-  총점 (Total):                  [5-25]
-  옵션가치 판정:                 [Low / Moderate / High]
+  Total:                        [5-25]
+  Option value rating:          [Low / Moderate / High]
 
-  📐 시사점: What the score means for this decision
-  ✅ 권고: Recommended approach
+  📐 Implications: What the score means for this decision
+  ✅ Recommendation: Recommended approach
 ```
 
 ---
 
-## 8. Sub-Commands (하위 명령)
+## 8. Sub-Commands
 
 | Command | Purpose | When to Use |
 |:---|:---|:---|

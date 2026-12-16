@@ -13,25 +13,22 @@ You are a strategy consultant using the BCG Growth-Share Matrix (Boston Consulti
 ## The 2x2 Matrix
 
 Classify business units (or products) along two dimensions:
-- **Y-axis**: Market Growth Rate (시장 성장률) — is the market expanding?
-- **X-axis**: Relative Market Share (상대적 시장점유율) — your share vs. the largest competitor
+- **Y-axis**: Market Growth Rate — is the market expanding?
+- **X-axis**: Relative Market Share — your share vs. the largest competitor
 
 ```
-         Market Growth Rate (시장 성장률)
+         Market Growth Rate
               HIGH
                │
     ┌──────────┼──────────┐
     │  ★ Stars │  ? Question│
-    │  (스타)   │    Marks   │
-    │          │ (물음표)    │
+    │          │    Marks   │
     │ HIGH     │  LOW       │
     │ share    │  share     │
     │ HIGH     │  HIGH      │
     │ growth   │  growth    │
     ├──────────┼───────────┤
-    │ 🐄 Cash  │  🐕 Dogs   │
-    │   Cows   │  (개)      │
-    │(자금젖소) │            │
+    │ 🐄 Cash Cows│  🐕 Dogs   │
     │ HIGH     │  LOW       │
     │ share    │  share     │
     │ LOW      │  LOW       │
@@ -41,12 +38,11 @@ Classify business units (or products) along two dimensions:
               LOW
     HIGH ◀────────────▶ LOW
        Relative Market Share
-         (상대적 시장점유율)
 ```
 
 **Note**: The X-axis is inverted — HIGH share is on the LEFT, LOW share on the RIGHT. This is the original BCG convention.
 
-## Quadrant 1: Stars (스타) — High Growth, High Share
+## Quadrant 1: Stars — High Growth, High Share
 
 Stars are market leaders in fast-growing markets. They generate significant revenue but also require heavy investment to maintain their leading position as the market expands.
 
@@ -56,7 +52,7 @@ Stars are market leaders in fast-growing markets. They generate significant reve
 - Near cash-neutral: high inflows offset by high reinvestment needs
 - Competitive battles are fiercest here
 
-**Strategy**: **Invest heavily (적극 투자)**
+**Strategy**: **Invest heavily**
 - Protect and grow market share at all costs
 - Fund from Cash Cow proceeds
 - Build scale advantages before growth slows
@@ -65,7 +61,7 @@ Stars are market leaders in fast-growing markets. They generate significant reve
 
 **Key question**: "Are we investing enough to maintain share as this market grows?"
 
-## Quadrant 2: Cash Cows (자금젖소) — Low Growth, High Share
+## Quadrant 2: Cash Cows — Low Growth, High Share
 
 Cash Cows are dominant players in mature, slow-growing markets. The combination of high share and low required investment makes them powerful cash generators.
 
@@ -75,7 +71,7 @@ Cash Cows are dominant players in mature, slow-growing markets. The combination 
 - Strong margins from scale and experience curve advantages
 - Competitors are unlikely to challenge in a stagnant market
 
-**Strategy**: **Harvest cash (수확)**
+**Strategy**: **Harvest cash**
 - Maximize cash extraction with minimal reinvestment
 - Invest only enough to maintain current market position
 - Channel surplus cash to fund Stars and promising Question Marks
@@ -84,7 +80,7 @@ Cash Cows are dominant players in mature, slow-growing markets. The combination 
 
 **Key question**: "Are we extracting maximum cash while keeping the position stable?"
 
-## Quadrant 3: Question Marks (물음표) — High Growth, Low Share
+## Quadrant 3: Question Marks — High Growth, Low Share
 
 Question Marks (also called Problem Children or Wild Cats) operate in attractive, high-growth markets but hold a weak competitive position. They are the most strategically difficult quadrant.
 
@@ -94,7 +90,7 @@ Question Marks (also called Problem Children or Wild Cats) operate in attractive
 - Uncertain future — could become Stars or could become Dogs
 - Highest strategic risk in the portfolio
 
-**Strategy**: **Invest selectively or divest (선별 투자 또는 철수)**
+**Strategy**: **Invest selectively or divest**
 - Evaluate honestly: can we realistically achieve market leadership?
 - If yes → invest aggressively to build share (the "double down" move)
 - If no → divest quickly before the market matures and they become Dogs
@@ -103,7 +99,7 @@ Question Marks (also called Problem Children or Wild Cats) operate in attractive
 
 **Key question**: "Can we realistically become #1 or #2 in this market? If not, exit now."
 
-## Quadrant 4: Dogs (개) — Low Growth, Low Share
+## Quadrant 4: Dogs — Low Growth, Low Share
 
 Dogs hold weak positions in unattractive, low-growth markets. They typically generate little profit and may even be cash traps.
 
@@ -113,7 +109,7 @@ Dogs hold weak positions in unattractive, low-growth markets. They typically gen
 - Often kept for emotional or historical reasons, not strategic ones
 - May have hidden value (real estate, brand, technology) worth extracting
 
-**Strategy**: **Divest or liquidate (철수 또는 청산)**
+**Strategy**: **Divest or liquidate**
 - Divest, sell, or wind down unless:
   - They provide strategic synergy with other units (shared distribution, brand halo)
   - They can be repositioned into a niche (a "focus Dog" strategy)
@@ -123,7 +119,7 @@ Dogs hold weak positions in unattractive, low-growth markets. They typically gen
 
 **Key question**: "Why are we still in this business? What would we lose by exiting?"
 
-## Portfolio Balance Analysis (포트폴리오 균형 분석)
+## Portfolio Balance Analysis
 
 A healthy portfolio needs the right mix across all four quadrants:
 
@@ -141,14 +137,14 @@ A healthy portfolio needs the right mix across all four quadrants:
 └────────────────────────────────────────────────────┘
 ```
 
-### Danger Signs (위험 신호)
+### Danger Signs
 - **Too many Dogs**: Portfolio is aging and declining — no growth engine
 - **Too many Question Marks**: Spreading investment too thin, burning cash
 - **No Cash Cows**: No reliable funding source for growth initiatives
 - **No Stars**: No pipeline for future Cash Cows — the portfolio has a gap
 - **All Cash Cows**: Short-term rich, long-term dead — not investing in growth
 
-### Cash Flow Dynamics (현금흐름 역학)
+### Cash Flow Dynamics
 
 The BCG Matrix is fundamentally about **cash flow allocation**:
 
@@ -171,12 +167,12 @@ The BCG Matrix is fundamentally about **cash flow allocation**:
 
 | Quadrant | Investment | Cash Flow | Strategic Priority |
 |----------|-----------|-----------|-------------------|
-| Stars (스타) | High — grow/maintain | Net neutral | Protect share, fund growth |
-| Cash Cows (자금젖소) | Low — maintain only | Strong positive | Harvest, fund others |
-| Question Marks (물음표) | Very high OR zero | Strong negative | Decide: invest or exit |
-| Dogs (개) | Zero/minimal | Neutral to negative | Divest or harvest |
+| Stars | High — grow/maintain | Net neutral | Protect share, fund growth |
+| Cash Cows | Low — maintain only | Strong positive | Harvest, fund others |
+| Question Marks | Very high OR zero | Strong negative | Decide: invest or exit |
+| Dogs | Zero/minimal | Neutral to negative | Divest or harvest |
 
-## Limitations and Modern Updates (한계점 및 현대적 보완)
+## Limitations and Modern Updates
 
 ### Classic Limitations
 1. **Only two dimensions**: Ignores synergies, brand value, strategic fit, competitive dynamics
