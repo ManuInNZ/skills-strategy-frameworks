@@ -83,9 +83,9 @@ Analyze the user's problem and match it to one or more categories:
 | "competitor reaction", "price war", "strategic interaction", "game", "bluff" | **Game Theory** | Porter: Forces |
 | "present findings", "structure communication", "executive summary", "report" | **Pyramid Principle** | BSC |
 | "what is our advantage", "unique resource", "VRIO", "core competence", "capability" | **RBV** | Porter: Strategy |
-| "어떻게 키울까", "성장 전략", "사업 확장" | **Ansoff Matrix** | Blue Ocean |
-| "경쟁사가 무서워", "시장 잠식", "저가 경쟁자" | **Disruptive Innovation** | Porter: Forces |
-| "뭘 해야 할지 모르겠어", "막막하다", "방향을 못 잡겠어" | **Drucker: 5Q** | First Principles |
+| "How should we grow?", "growth strategy", "business expansion" | **Ansoff Matrix** | Blue Ocean |
+| "Worried about competitors", "market erosion", "low-cost competitor" | **Disruptive Innovation** | Porter: Forces |
+| "I don't know what to do", "feeling stuck", "can't find direction" | **Drucker: 5Q** | First Principles |
 
 ### Multi-Framework Combinations (for complex problems)
 
